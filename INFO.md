@@ -30,25 +30,35 @@ Wszystkie informacje zebrane od klienta. Źródło prawdy dla treści strony.
 
 - Od ponad 10 lat zajmujemy się tylko piercingiem.
 - Ponad 100 tys. wykonanych przekłuć (wersja zatwierdzona: „ponad”).
-- W cenie przekłucia: biżuteria z tytanu chirurgicznego + zestaw startowy do pielęgnacji.
-- Wszystkie narzędzia i kolczyki są sterylizowane lub jednorazowe.
-- Po zabiegu klient dostaje „Zalecenia po Body Piercingu”.
-- Studio szkoli z przekłuwania ciała (kursy piercingu), związane z Łódzkimi Warsztatami Piercingu (ŁWP).
+- W cenie przekłucia: biżuteria z tytanu chirurgicznego / implantacyjnego (najczęściej gwint wewnętrzny) + zestaw startowy do pielęgnacji.
+- Po zabiegu: pisemne „Zalecenia po Body Piercingu” + voucher na 2 bezpłatne kontrole.
+- Narzędzia i kolczyki sterylne lub jednorazowe; praca w rękawiczkach i maseczkach; igły do przekłuwania ciała.
+- Studio szkoli z przekłuwania ciała (kursy piercingu). Szkolenia: certyfikowany system ISO 9001 (cert. nr 29/12/2025/TS/WA/2731/304, ważny do 28.12.2028).
+- Studio organizuje Łódzkie Warsztaty Piercingu (ŁWP).
+- Maria prowadzi też drugie studio: Happy Piercing, ul. Krzyżowa 12, Łódź (część zespołu pracuje w obu).
+- Facebook: https://www.facebook.com/Maria-Twarowska-PiercingBeauty-423568534658103/ (na stronie nie linkujemy — tylko Instagram).
 
 ## Zespół
 
+Źródło: Booksy (grudzień 2026).
+
 | Osoba | Marka / opis | Instagram |
 |---|---|---|
-| Maria Twarowska | Właścicielka, przekłucia zaawansowane, ponad 10 lat doświadczenia | — |
+| Maria Twarowska | Założycielka, przekłucia zaawansowane, 10+ lat, kursy APP | — |
 | Helena | Medusa Piercing | @medusa.piercing._ |
 | Dobrusia | Makabra Piercing | @makabrapiercing_ |
-| Angelika | A. Wiśniewska Piercing | ? |
+| Julia | Converse Piercing | ? |
+| Lena Gasztych | Needlekitty (też fotografka studia) | ? |
+| Angelika Wiśniewska | A. Wiśniewska Piercing | @a.wisniewska.piercing |
+| Justyna Stasiak | Adore Piercing (głównie przekłucia podstawowe) | ? |
+
+Na Booksy jest też Anna Cielecka (Senior Piercer z Berlina, gość ŁWP 2026) — na stronie jej nie ma, do potwierdzenia.
 
 ## Opinie
 
 | Serwis | Ocena | Liczba opinii |
 |---|---|---|
-| Booksy | 5/5 | 3,8 tys. |
+| Booksy | 5/5 | 4004 |
 | Google | 4,9/5 | 754 |
 | Facebook | 98% poleca | 243 |
 
@@ -58,24 +68,25 @@ Wszystkie informacje zebrane od klienta. Źródło prawdy dla treści strony.
 - Kolory: czerń + biel (logo), krem jako tło, szałwiowa zieleń z wyróżnionych relacji na IG jako akcent.
 - Czcionki: Cormorant Garamond (nagłówki, kursywa) + Manrope (tekst). Pliki trzymamy lokalnie w `assets/fonts/` (bez Google Fonts, zgodnie z RODO).
 
+## Cennik
+
+Przepisany z Booksy (grudzień 2026) — 61 pozycji, z wiekiem minimalnym. Przy zmianach cen trzeba poprawić `index.html` (sekcja CENNIK).
+
 ## Brakuje (od Rafała)
 
 - [ ] Logo w oryginalnym pliku (teraz jest odtworzone w SVG jako tymczasowe)
 - [ ] Zdjęcie główne (poziome, najlepiej czarno-białe, jak baner na FB)
-- [ ] Zdjęcia zespołu (Maria, Helena, Dobrusia, Angelika)
+- [ ] Zdjęcia zespołu (Maria, Helena, Dobrusia, Julia, Lena, Angelika, Justyna) — są na Booksy
 - [ ] Zdjęcia prac do galerii (8–12 sztuk)
 - [ ] Zdjęcia studia (wnętrze)
-- [ ] Cennik (lub dostęp do strony Booksy, żeby go przepisać)
 - [ ] Treść „Jak się dostać?” (wyróżniona relacja na IG)
 - [ ] Treść „Zaleceń po Body Piercingu” — teraz na stronie są ogólne zalecenia
 - [ ] 3–6 prawdziwych opinii klientów (tekst + imię), do sekcji opinii
-- [ ] Instagram Angeliki (jeśli ma)
 - [ ] Link do strony Łódzkich Warsztatów Piercingu
-- [ ] Link do Facebooka
 
 ## Do potwierdzenia przez studio
 
 - [ ] Zasady dla osób niepełnoletnich (od ilu lat, czy z rodzicem/opiekunem, czy z dowodem)
-- [ ] Lista wykonywanych przekłuć w cenniku
+- [ ] Czy Justyna ma być na stronie (jest na Booksy, ale nie w opisie zespołu)
 - [ ] Czasy gojenia w sekcji „Pielęgnacja” (wpisane orientacyjne, ogólnie przyjęte)
 - [ ] Ucięte zdanie z grafiku: „Godziny poza grafikiem? Pracujesz w tygodniu a niedziela…”

@@ -379,7 +379,20 @@ h3 { font-size: 1.05rem; font-weight: 600; }
 .person-ig { font-size: 0.9rem; color: var(--sage-800); text-decoration: none; border-bottom: 1px solid currentColor; }
 .person-ig:hover { color: var(--ink); }
 
-@media (min-width: 900px) { .team { grid-template-columns: repeat(4, 1fr); gap: 24px; } }
+@media (min-width: 900px) { .team { grid-template-columns: repeat(3, 1fr); gap: 48px 32px; } }
+
+.founder {
+  display: grid; gap: 24px;
+  margin-bottom: clamp(48px, 7vw, 72px);
+  padding-bottom: clamp(48px, 7vw, 72px);
+  border-bottom: 1px solid rgba(72, 82, 59, .2);
+}
+.founder-photo { margin-bottom: 0; }
+.founder h3 { font-family: var(--serif); font-weight: 500; font-size: clamp(2.2rem, 6vw, 3rem); margin-bottom: 18px; }
+.founder-copy p:not(.person-role) { color: var(--muted); font-size: 1.02rem; max-width: 560px; }
+@media (min-width: 760px) {
+  .founder { grid-template-columns: minmax(240px, 0.8fr) 1.2fr; gap: 56px; align-items: center; }
+}
 
 /* ---------- Cennik ---------- */
 .tabs {
@@ -400,11 +413,21 @@ h3 { font-size: 1.05rem; font-weight: 600; }
 .tab[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: var(--white); }
 
 .price-list { border-top: 1px solid var(--line); max-width: 760px; }
+@media (min-width: 1024px) {
+  .price-list { max-width: none; columns: 2; column-gap: 56px; }
+  .price-list li { break-inside: avoid; }
+}
 .price-list li {
   display: flex; align-items: baseline; gap: 12px;
   padding: 18px 0; border-bottom: 1px solid var(--line);
 }
-.price-name { font-size: 1.02rem; font-weight: 500; }
+.price-name { font-size: 1.02rem; font-weight: 500; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.price-age {
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em;
+  padding: 2px 8px; border-radius: 999px;
+  background: var(--sage-100); color: var(--sage-800);
+  white-space: nowrap;
+}
 .price { margin-left: auto; font-family: var(--serif); font-size: 1.35rem; font-weight: 500; white-space: nowrap; }
 .price--todo { color: var(--sage-600); opacity: .7; }
 
