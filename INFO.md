@@ -65,8 +65,9 @@ Na Booksy jest też Anna Cielecka (Senior Piercer z Berlina, gość ŁWP 2026) �
 ## Wygląd
 
 - Logo: czarno-białe, okrąg z napisami „MARIA TWAROWSKA” / „PIERCING & BEAUTY”, w środku kółko (podkowa) przebite igłą.
-- Kolory: czerń + biel (logo), krem jako tło, szałwiowa zieleń z wyróżnionych relacji na IG jako akcent.
-- Czcionki: Cormorant Garamond (nagłówki, kursywa) + Manrope (tekst). Pliki trzymamy lokalnie w `assets/fonts/` (bez Google Fonts, zgodnie z RODO).
+- Kierunek: redakcyjny lookbook — czerń, biel (jak logo i baner FB), duże zdjęcia makro prac, precyzyjne „techniczne” detale.
+- Czcionki: Bodoni Moda (nagłówki), Inter Tight (tekst), JetBrains Mono (etykiety, ceny, wiek). Lokalnie w `assets/fonts/` (bez Google Fonts — RODO).
+- Zdjęcia: z profilu studia na Booksy (zespół, prace, studio, logo).
 
 ## Cennik
 
@@ -74,10 +75,10 @@ Przepisany z Booksy (grudzień 2026) — 61 pozycji, z wiekiem minimalnym. Przy 
 
 ## Brakuje (od Rafała)
 
-- [ ] Logo w oryginalnym pliku (teraz jest odtworzone w SVG jako tymczasowe)
-- [ ] Zdjęcie główne (poziome, najlepiej czarno-białe, jak baner na FB)
-- [ ] Zdjęcia zespołu (Maria, Helena, Dobrusia, Julia, Lena, Angelika, Justyna) — są na Booksy
-- [ ] Zdjęcia prac do galerii (8–12 sztuk)
+- [x] Logo — wzięte z Booksy (jest OK, ale wektor SVG byłby ostrzejszy)
+- [ ] Zdjęcie główne w lepszej rozdzielczości (teraz z Booksy, ~800 px szer.)
+- [x] Zdjęcia zespołu — z Booksy
+- [x] Zdjęcia prac — z Booksy (lookbook + podgląd w cenniku)
 - [ ] Zdjęcia studia (wnętrze)
 - [ ] Treść „Jak się dostać?” (wyróżniona relacja na IG)
 - [ ] Treść „Zaleceń po Body Piercingu” — teraz na stronie są ogólne zalecenia

@@ -2,19 +2,21 @@
 <html lang="pl">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Piercing &amp; Beauty – Maria Twarowska | Studio body piercingu w Łodzi</title>
-  <meta name="description" content="Studio body piercingu w Łodzi (Tobaco Park, ul. Kopernika 62/3). Od ponad 10 lat tylko piercing, ponad 100 tys. przekłuć. Biżuteria z tytanu i zestaw do pielęgnacji w cenie. Zapisy przez Booksy.">
-  <meta name="theme-color" content="#141414">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Piercing &amp; Beauty – Maria Twarowska · Studio body piercingu, Łódź</title>
+  <meta name="description" content="Studio body piercingu w Łodzi, Tobaco Park (ul. Kopernika 62/3). Od ponad 10 lat tylko piercing, ponad 100 000 przekłuć. Tytan implantacyjny, zestaw do pielęgnacji i 2 kontrole w cenie. Zapisy przez Booksy.">
+  <meta name="theme-color" content="#0d0d0c">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pl_PL">
   <meta property="og:title" content="Piercing &amp; Beauty – Maria Twarowska">
   <meta property="og:description" content="Tylko piercing. Od ponad 10 lat. Studio body piercingu w Łodzi, Tobaco Park.">
+  <!-- TODO po zakupie domeny: <meta property="og:image" content="https://DOMENA/assets/img/hero.webp"> -->
 
-  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-ext-500-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/manrope-latin-ext-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-tight-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/hero.webp" as="image" type="image/webp">
   <link rel="stylesheet" href="css/style.css">
 
   <script type="application/ld+json">
@@ -24,9 +26,9 @@
     "name": "Piercing & Beauty – Maria Twarowska",
     "description": "Studio body piercingu w Łodzi. Od ponad 10 lat tylko piercing.",
     "telephone": "+48 796 396 300",
-    "geo": { "@type": "GeoCoordinates", "latitude": 51.7582383, "longitude": 19.4382652 },
     "email": "twarowska.beauty@gmail.com",
-    "priceRange": "$$",
+    "priceRange": "20–380 zł",
+    "geo": { "@type": "GeoCoordinates", "latitude": 51.7582383, "longitude": 19.4382652 },
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "ul. Mikołaja Kopernika 62 lok. 3",
@@ -47,574 +49,494 @@
   </script>
 </head>
 <body>
+  <a class="skip" href="#main">Przejdź do treści</a>
 
-  <!-- Logo (tymczasowo odtworzone w SVG — do podmiany na oryginalny plik) -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="logo" viewBox="0 0 200 200">
-      <circle cx="100" cy="100" r="95" fill="none" stroke="currentColor" stroke-width="4"/>
-      <path id="logo-top" d="M30 100 A70 70 0 0 1 170 100" fill="none"/>
-      <path id="logo-bottom" d="M18 100 A82 82 0 0 0 182 100" fill="none"/>
-      <text font-family="Manrope, sans-serif" font-size="16.5" font-weight="600" letter-spacing="1.6" fill="currentColor" text-anchor="middle"><textPath href="#logo-top" startOffset="50%">MARIA TWAROWSKA</textPath></text>
-      <text font-family="Manrope, sans-serif" font-size="14.5" font-weight="600" letter-spacing="2.4" fill="currentColor" text-anchor="middle"><textPath href="#logo-bottom" startOffset="50%">PIERCING &amp; BEAUTY</textPath></text>
-      <path d="M87 81.5 A26 26 0 1 0 113 81.5" fill="none" stroke="currentColor" stroke-width="3.5"/>
-      <circle cx="87" cy="81.5" r="5.5" fill="currentColor"/>
-      <circle cx="113" cy="81.5" r="5.5" fill="currentColor"/>
-      <path d="M44 104 L62 98.5 H148 a5.5 5.5 0 0 1 0 11 H62 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
-      <rect x="131" y="102" width="13" height="4" rx="2" fill="currentColor"/>
-    </symbol>
-  </svg>
+  <!-- ===================== NAGŁÓWEK ===================== -->
+  <header class="hdr" id="hdr">
+    <a class="hdr-brand" href="#top" aria-label="Piercing &amp; Beauty – Maria Twarowska, na górę strony">
+      <img src="assets/img/logo.png" alt="" width="40" height="40">
+      <span>Piercing&nbsp;&amp;&nbsp;Beauty</span>
+    </a>
 
-  <a class="skip-link" href="#main">Przejdź do treści</a>
+    <nav class="hdr-nav" id="menu" aria-label="Menu główne">
+      <ul>
+        <li><a href="#studio"><span class="mono">01</span>Studio</a></li>
+        <li><a href="#lookbook"><span class="mono">02</span>Lookbook</a></li>
+        <li><a href="#cennik"><span class="mono">03</span>Cennik</a></li>
+        <li><a href="#zespol"><span class="mono">04</span>Zespół</a></li>
+        <li><a href="#pielegnacja"><span class="mono">05</span>Pielęgnacja</a></li>
+        <li><a href="#kontakt"><span class="mono">06</span>Kontakt</a></li>
+      </ul>
+      <div class="hdr-nav-foot">
+        <a href="tel:+48796396300">796 396 300</a>
+        <a href="https://www.instagram.com/piercing.beauty.lodz/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </nav>
 
-  <!-- ============ NAGŁÓWEK ============ -->
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Piercing &amp; Beauty – Maria Twarowska, strona główna">
-        <svg class="brand-logo" aria-hidden="true"><use href="#logo"/></svg>
-        <span class="brand-text">
-          <span class="brand-name">Piercing &amp; Beauty</span>
-          <span class="brand-sub">Maria Twarowska</span>
-        </span>
-      </a>
+    <a class="hdr-cta" href="https://booksy.com/pl-pl/6400_piercing-beauty-maria-twarowska_tatuaz-i-piercing_23280_lodz" target="_blank" rel="noopener">Umów wizytę <span aria-hidden="true">↗</span></a>
 
-      <nav class="nav" id="nav" aria-label="Menu główne">
-        <ul>
-          <li><a href="#o-nas">O nas</a></li>
-          <li><a href="#zespol">Zespół</a></li>
-          <li><a href="#cennik">Cennik</a></li>
-          <li><a href="#pielegnacja">Pielęgnacja</a></li>
-          <li><a href="#faq">FAQ</a></li>
-          <li><a href="#kontakt">Kontakt</a></li>
-        </ul>
-        <a class="btn btn--dark nav-cta" href="https://booksy.com/pl-pl/6400_piercing-beauty-maria-twarowska_tatuaz-i-piercing_23280_lodz" target="_blank" rel="noopener">Umów wizytę</a>
-      </nav>
-
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Otwórz menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+    <button class="hdr-burger" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="sr">Menu</span><i></i><i></i>
+    </button>
   </header>
 
   <main id="main">
 
-    <!-- ============ START ============ -->
-    <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow">Studio body piercingu · Łódź · Tobaco Park</p>
-          <h1 class="hero-title">
-            <span>Tylko piercing.</span>
-            <em>Od ponad 10&nbsp;lat.</em>
-          </h1>
-          <p class="hero-lead">
-            Przekłuwamy bezpiecznie, sterylnie i&nbsp;z&nbsp;dbałością o&nbsp;każdy detal.
-            Biżuteria z&nbsp;tytanu chirurgicznego i&nbsp;zestaw do pielęgnacji są już w&nbsp;cenie przekłucia.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn--dark btn--lg" href="https://booksy.com/pl-pl/6400_piercing-beauty-maria-twarowska_tatuaz-i-piercing_23280_lodz" target="_blank" rel="noopener">
-              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
-              Umów wizytę na Booksy
-            </a>
-            <a class="btn btn--ghost btn--lg" href="tel:+48796396300">
-              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
-              796 396 300
-            </a>
-          </div>
-        </div>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="top">
+      <figure class="hero-photo">
+        <img src="assets/img/hero.webp" alt="Maria Twarowska podczas przekłuwania" width="788" height="985" fetchpriority="high">
+      </figure>
 
-        <div class="hero-media">
-          <div class="ph ph--hero" role="img" aria-label="Miejsce na zdjęcie główne">
-            <svg class="ph-logo" aria-hidden="true"><use href="#logo"/></svg>
-            <span class="ph-label">Zdjęcie główne</span>
-          </div>
+      <div class="hero-copy">
+        <p class="mono hero-kicker">Studio body piercingu&nbsp;— Łódź, Tobaco Park</p>
+        <h1 class="hero-title">
+          <span class="hero-line">Piercing</span>
+          <span class="hero-line hero-line--i"><em>&amp;</em> Beauty</span>
+        </h1>
+        <div class="hero-foot">
+          <p class="hero-lead">Tylko piercing. Od&nbsp;ponad dziesięciu lat. Precyzyjnie, sterylnie i&nbsp;z&nbsp;biżuterią z&nbsp;tytanu implantacyjnego w&nbsp;cenie.</p>
+          <a class="link-arrow" href="#cennik">Zobacz cennik</a>
         </div>
       </div>
 
-      <div class="container">
-        <ul class="stats">
-          <li><strong>100 tys.+</strong><span>wykonanych przekłuć</span></li>
-          <li><strong>10+ lat</strong><span>tylko piercing</span></li>
-          <li><strong>4,9 <span class="star" aria-hidden="true">★</span></strong><span>754 opinie w Google</span></li>
-          <li><strong>5,0 <span class="star" aria-hidden="true">★</span></strong><span>4 tys. opinii na Booksy</span></li>
+      <a class="badge" href="https://booksy.com/pl-pl/6400_piercing-beauty-maria-twarowska_tatuaz-i-piercing_23280_lodz" target="_blank" rel="noopener" aria-label="Umów wizytę na Booksy">
+        <svg class="badge-ring" viewBox="0 0 200 200" aria-hidden="true">
+          <defs><path id="badge-circle" d="M100 100 m-78 0 a78 78 0 1 1 156 0 a78 78 0 1 1 -156 0"/></defs>
+          <text><textPath href="#badge-circle">Umów wizytę · Booksy · Umów wizytę · Booksy ·</textPath></text>
+        </svg>
+        <svg class="badge-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M24 18 A14 14 0 1 0 40 18" fill="none" stroke="currentColor" stroke-width="2.2"/>
+          <circle cx="24" cy="18" r="3.4" fill="currentColor"/><circle cx="40" cy="18" r="3.4" fill="currentColor"/>
+          <path d="M8 34 L16 31.5 H56" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M16 31.5 V36.5 H55" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </a>
+
+      <dl class="hero-meta mono">
+        <div><dt>Adres</dt><dd>Kopernika 62/3</dd></div>
+        <div><dt>Pn–Pt</dt><dd>10:30–19:00</dd></div>
+        <div><dt>Sb / Nd</dt><dd>9–15 / 9–14</dd></div>
+        <div class="hero-meta-status"><dt>Teraz</dt><dd data-open-status>—</dd></div>
+      </dl>
+    </section>
+
+    <!-- ===================== STUDIO / MANIFEST ===================== -->
+    <section class="studio" id="studio">
+      <div class="wrap">
+        <p class="mono label"><span>01</span> Studio</p>
+
+        <p class="manifesto">
+          Nie tatuujemy. Nie robimy wszystkiego po&nbsp;trochu. Od&nbsp;ponad dziesięciu lat robimy jedno&nbsp;—
+          <span class="chip"><img src="assets/img/lookbook/02.webp" alt="" width="720" height="900"></span>
+          przekłuwamy. Z&nbsp;szacunkiem do anatomii, sterylnie i&nbsp;z&nbsp;biżuterią, która goi się
+          <span class="chip"><img src="assets/img/lookbook/03.webp" alt="" width="720" height="900"></span>
+          tak, jak powinna.
+        </p>
+
+        <div class="figures">
+          <div class="figure-big">
+            <span class="num">100&thinsp;000<sup>+</sup></span>
+            <span class="mono">wykonanych przekłuć</span>
+          </div>
+          <ul class="ratings mono">
+            <li><span>Booksy</span><b>5,0</b><span>4&thinsp;004 opinie</span></li>
+            <li><span>Google</span><b>4,9</b><span>754 opinie</span></li>
+            <li><span>Facebook</span><b>98<small>%</small></b><span>poleca · 243</span></li>
+          </ul>
+        </div>
+
+        <ul class="pillars">
+          <li>
+            <img src="assets/img/studio/przeklucie.webp" alt="Przekłuwanie igłą do body piercingu" width="800" height="600" loading="lazy">
+            <p class="mono">Technika</p>
+            <h3>Igły, nie pistolety</h3>
+            <p>Przekłuwamy wyłącznie igłami stworzonymi do body piercingu — także płatki uszu u&nbsp;dzieci.</p>
+          </li>
+          <li>
+            <img src="assets/img/studio/sterylizacja.webp" alt="Sprzęt do mycia i sterylizacji narzędzi" width="800" height="600" loading="lazy">
+            <p class="mono">Higiena</p>
+            <h3>Sterylnie albo jednorazowo</h3>
+            <p>Każde narzędzie i&nbsp;każdy kolczyk są sterylne lub jednorazowe. Rękawiczki, maseczki, aseptyka.</p>
+          </li>
+          <li>
+            <img src="assets/img/studio/bizuteria.webp" alt="Ekspozycja biżuterii w studiu" width="800" height="600" loading="lazy">
+            <p class="mono">Biżuteria</p>
+            <h3>Tytan implantacyjny w&nbsp;cenie</h3>
+            <p>Najczęściej z&nbsp;gwintem wewnętrznym. Do tego zestaw startowy, zalecenia i&nbsp;voucher na 2&nbsp;bezpłatne kontrole.</p>
+          </li>
         </ul>
       </div>
     </section>
 
-    <!-- ============ O NAS / DLACZEGO MY ============ -->
-    <section class="section" id="o-nas">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Dlaczego my</p>
-          <h2>Robimy jedną rzecz <em>i&nbsp;robimy ją dobrze</em></h2>
-          <p class="section-lead">
-            Nie wykonujemy tatuaży — skupiamy się wyłącznie na przekłuwaniu ciała.
-            Przekłucia zaawansowane wykonuje Maria Twarowska, piercerka z&nbsp;ponad 10-letnim doświadczeniem.
-          </p>
-        </header>
+    <!-- ===================== LOOKBOOK ===================== -->
+    <section class="lookbook" id="lookbook" aria-labelledby="lookbook-title">
+      <div class="wrap lookbook-head">
+        <p class="mono label label--light"><span>02</span> Lookbook</p>
+        <h2 id="lookbook-title" class="h-xl">Nasze <em>prace</em></h2>
+        <div class="lookbook-ctrl">
+          <button type="button" class="ctrl" data-scroll="-1" aria-label="Poprzednie zdjęcia">←</button>
+          <button type="button" class="ctrl" data-scroll="1" aria-label="Następne zdjęcia">→</button>
+        </div>
+      </div>
 
-        <ul class="features">
-          <li class="feature">
-            <span class="feature-num">01</span>
-            <h3>Tylko piercing</h3>
-            <p>Od ponad 10 lat zajmujemy się wyłącznie przekłuwaniem. Wykonaliśmy już ponad 100 tysięcy przekłuć.</p>
-          </li>
-          <li class="feature">
-            <span class="feature-num">02</span>
-            <h3>Tytan w cenie</h3>
-            <p>W cenę przekłucia wliczona jest biżuteria z tytanu chirurgicznego / implantacyjnego, najczęściej z gwintem wewnętrznym.</p>
-          </li>
-          <li class="feature">
-            <span class="feature-num">03</span>
-            <h3>Sterylnie, zawsze</h3>
-            <p>Narzędzia i kolczyki są sterylne lub jednorazowe. Pracujemy w rękawiczkach i maseczkach, igłami stworzonymi do przekłuwania ciała.</p>
-          </li>
-          <li class="feature">
-            <span class="feature-num">04</span>
-            <h3>Opieka po zabiegu</h3>
-            <p>Dostajesz zestaw startowy do pielęgnacji, pisemne zalecenia i voucher na 2 bezpłatne kontrole po przekłuciu.</p>
-          </li>
-        </ul>
+      <ul class="lookbook-track" id="lookbook-track" tabindex="0" aria-label="Zdjęcia prac — przewijaj w poziomie">
+        <li><img src="assets/img/lookbook/01.webp" alt="Kompozycja przekłuć ucha" width="720" height="900" loading="lazy"><span class="mono">01 — Kompozycja ucha</span></li>
+        <li><img src="assets/img/lookbook/02.webp" alt="Ear styling ze złotą biżuterią" width="720" height="900" loading="lazy"><span class="mono">02 — Ear styling</span></li>
+        <li><img src="assets/img/lookbook/03.webp" alt="Nostril ze złotym kolczykiem" width="720" height="900" loading="lazy"><span class="mono">03 — Nostril</span></li>
+        <li><img src="assets/img/lookbook/04.webp" alt="Kolorowa kompozycja przekłuć ucha" width="720" height="900" loading="lazy"><span class="mono">04 — Kompozycja ucha</span></li>
+        <li><img src="assets/img/lookbook/05.webp" alt="Przekłucie wargi i nosa" width="720" height="900" loading="lazy"><span class="mono">05 — Warga i nos</span></li>
+        <li><img src="assets/img/lookbook/06.webp" alt="Helix ze złotymi kółkami" width="720" height="900" loading="lazy"><span class="mono">06 — Helix</span></li>
+        <li><img src="assets/img/lookbook/07.webp" alt="Septum i labret" width="720" height="900" loading="lazy"><span class="mono">07 — Septum &amp; labret</span></li>
+        <li><img src="assets/img/lookbook/08.webp" alt="Płatek ucha z kółkiem" width="720" height="900" loading="lazy"><span class="mono">08 — Płatek</span></li>
+        <li><img src="assets/img/lookbook/09.webp" alt="Płatki ucha z ozdobną biżuterią" width="720" height="900" loading="lazy"><span class="mono">09 — Płatki</span></li>
+        <li><img src="assets/img/lookbook/10.webp" alt="Kompozycja przekłuć na chrząstce ucha" width="720" height="900" loading="lazy"><span class="mono">10 — Chrząstka ucha</span></li>
+        <li><img src="assets/img/lookbook/11.webp" alt="Kompozycja przekłuć ucha" width="720" height="900" loading="lazy"><span class="mono">11 — Kompozycja ucha</span></li>
+        <li><img src="assets/img/lookbook/12.webp" alt="Przekłucie pępka" width="720" height="900" loading="lazy"><span class="mono">12 — Pępek</span></li>
+        <li class="lookbook-more">
+          <a href="https://www.instagram.com/piercing.beauty.lodz/" target="_blank" rel="noopener">
+            <span class="mono">Ponad 800 postów</span>
+            <span class="h-md">Więcej na <em>Instagramie</em> ↗</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===================== CENNIK ===================== -->
+    <section class="prices" id="cennik" aria-labelledby="cennik-title">
+      <div class="wrap">
+        <div class="prices-head">
+          <p class="mono label"><span>03</span> Cennik</p>
+          <h2 id="cennik-title" class="h-xl">Menu <em>przekłuć</em></h2>
+          <p class="prices-intro">W&nbsp;cenie każdego przekłucia: biżuteria z&nbsp;tytanu, zestaw startowy do pielęgnacji, pisemne zalecenia i&nbsp;voucher na&nbsp;2 bezpłatne kontrole. Liczba przy pozycji to wiek minimalny.</p>
+        </div>
+
+        <div class="prices-body">
+          <figure class="preview" aria-hidden="true">
+            <div class="preview-frame">
+              <img id="preview-img" src="assets/img/uslugi/00.webp" alt="" width="560" height="700">
+            </div>
+            <figcaption class="mono"><span id="preview-name">Ear styling</span><span id="preview-price">100 zł</span></figcaption>
+          </figure>
+
+          <div class="prices-list">
+            <div class="cats" role="tablist" aria-label="Kategorie">
+              <button class="cat" role="tab" id="t-ucho" aria-controls="p-ucho" aria-selected="true">Ucho<sup class="mono">20</sup></button>
+              <button class="cat" role="tab" id="t-nos" aria-controls="p-nos" aria-selected="false" tabindex="-1">Nos<sup class="mono">3</sup></button>
+              <button class="cat" role="tab" id="t-usta" aria-controls="p-usta" aria-selected="false" tabindex="-1">Usta i język<sup class="mono">17</sup></button>
+              <button class="cat" role="tab" id="t-twarz" aria-controls="p-twarz" aria-selected="false" tabindex="-1">Twarz<sup class="mono">3</sup></button>
+              <button class="cat" role="tab" id="t-cialo" aria-controls="p-cialo" aria-selected="false" tabindex="-1">Ciało<sup class="mono">7</sup></button>
+              <button class="cat" role="tab" id="t-serwis" aria-controls="p-serwis" aria-selected="false" tabindex="-1">Serwis<sup class="mono">11</sup></button>
+            </div>
+            <div class="cat-panel" role="tabpanel" id="p-ucho" aria-labelledby="t-ucho">
+              <ul class="pl">
+                <li data-img="assets/img/uslugi/00.webp"><span class="pl-name">Ear styling — projekt kompozycji</span><span class="pl-age mono"></span><span class="pl-price">100&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/05.webp"><span class="pl-name">Płatek ucha</span><span class="pl-age mono" title="Wiek minimalny">7+</span><span class="pl-price">130&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/05.webp"><span class="pl-name">Dwa płatki uszu</span><span class="pl-age mono" title="Wiek minimalny">7+</span><span class="pl-price">260&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/06.webp"><span class="pl-name">Helix</span><span class="pl-age mono" title="Wiek minimalny">13+</span><span class="pl-price">150&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/07.webp"><span class="pl-name">Forward helix</span><span class="pl-age mono" title="Wiek minimalny">15+</span><span class="pl-price">150&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/08.webp"><span class="pl-name">Vertical helix</span><span class="pl-age mono" title="Wiek minimalny">15+</span><span class="pl-price">160&nbsp;zł</span></li>
+                <li><span class="pl-name">Hidden helix</span><span class="pl-age mono"></span><span class="pl-price">150&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/09.webp"><span class="pl-name">Tragus</span><span class="pl-age mono" title="Wiek minimalny">14+</span><span class="pl-price">150&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/10.webp"><span class="pl-name">Anti-tragus</span><span class="pl-age mono" title="Wiek minimalny">15+</span><span class="pl-price">170&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/11.webp"><span class="pl-name">Conch</span><span class="pl-age mono" title="Wiek minimalny">13+</span><span class="pl-price">150&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/12.webp"><span class="pl-name">Rook</span><span class="pl-age mono" title="Wiek minimalny">15+</span><span class="pl-price">150&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/13.webp"><span class="pl-name">Flat</span><span class="pl-age mono" title="Wiek minimalny">14+</span><span class="pl-price">150&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/14.webp"><span class="pl-name">Daith</span><span class="pl-age mono" title="Wiek minimalny">15+</span><span class="pl-price">160&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/15.webp"><span class="pl-name">Snug</span><span class="pl-age mono" title="Wiek minimalny">15+</span><span class="pl-price">160&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/16.webp"><span class="pl-name">Transverse lobe</span><span class="pl-age mono" title="Wiek minimalny">15+</span><span class="pl-price">170&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/19.webp"><span class="pl-name">Ragnar</span><span class="pl-age mono" title="Wiek minimalny">15+</span><span class="pl-price">170&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/20.webp"><span class="pl-name">Industrial</span><span class="pl-age mono" title="Wiek minimalny">16+</span><span class="pl-price">180&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/17.webp"><span class="pl-name">Orbital</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">300&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/18.webp"><span class="pl-name">UFO</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">300&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/43.webp"><span class="pl-name">Surface tragus</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">200&nbsp;zł</span></li>
+              </ul>
+            </div>
+            <div class="cat-panel" role="tabpanel" id="p-nos" aria-labelledby="t-nos" hidden>
+              <ul class="pl">
+                <li data-img="assets/img/uslugi/21.webp"><span class="pl-name">Nostril</span><span class="pl-age mono" title="Wiek minimalny">14+</span><span class="pl-price">150&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/22.webp"><span class="pl-name">Septum</span><span class="pl-age mono" title="Wiek minimalny">14+</span><span class="pl-price">150&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/23.webp"><span class="pl-name">Bridge</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">180&nbsp;zł</span></li>
+              </ul>
+            </div>
+            <div class="cat-panel" role="tabpanel" id="p-usta" aria-labelledby="t-usta" hidden>
+              <ul class="pl">
+                <li data-img="assets/img/uslugi/24.webp"><span class="pl-name">Język</span><span class="pl-age mono" title="Wiek minimalny">15+</span><span class="pl-price">170&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/25.webp"><span class="pl-name">Venom</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">350&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/26.webp"><span class="pl-name">Vertical labret</span><span class="pl-age mono" title="Wiek minimalny">15+</span><span class="pl-price">170&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/27.webp"><span class="pl-name">Central labret</span><span class="pl-age mono" title="Wiek minimalny">15+</span><span class="pl-price">170&nbsp;zł</span></li>
+                <li><span class="pl-name">Side labret</span><span class="pl-age mono" title="Wiek minimalny">16+</span><span class="pl-price">170&nbsp;zł</span></li>
+                <li><span class="pl-name">Lip ring</span><span class="pl-age mono"></span><span class="pl-price">170&nbsp;zł</span></li>
+                <li><span class="pl-name">Horizontal lip</span><span class="pl-age mono"></span><span class="pl-price">200&nbsp;zł</span></li>
+                <li><span class="pl-name">Jestrum</span><span class="pl-age mono" title="Wiek minimalny">16+</span><span class="pl-price">170&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/32.webp"><span class="pl-name">Monroe / Madonna</span><span class="pl-age mono" title="Wiek minimalny">16+</span><span class="pl-price">170&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/33.webp"><span class="pl-name">Medusa</span><span class="pl-age mono" title="Wiek minimalny">15+</span><span class="pl-price">170&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/34.webp"><span class="pl-name">Smiley / Frowney</span><span class="pl-age mono" title="Wiek minimalny">16+</span><span class="pl-price">160&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/35.webp"><span class="pl-name">Ashley</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">170&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/38.webp"><span class="pl-name">Spider bites</span><span class="pl-age mono" title="Wiek minimalny">16+</span><span class="pl-price">340&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/39.webp"><span class="pl-name">Snake bites</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">340&nbsp;zł</span></li>
+                <li><span class="pl-name">Angel bites</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">340&nbsp;zł</span></li>
+                <li><span class="pl-name">Dahlia bites</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">340&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/41.webp"><span class="pl-name">Angel fangs</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">380&nbsp;zł</span></li>
+              </ul>
+            </div>
+            <div class="cat-panel" role="tabpanel" id="p-twarz" aria-labelledby="t-twarz" hidden>
+              <ul class="pl">
+                <li data-img="assets/img/uslugi/01.webp"><span class="pl-name">Brew</span><span class="pl-age mono" title="Wiek minimalny">15+</span><span class="pl-price">160&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/45.webp"><span class="pl-name">Anti eyebrow</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">200&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/36.webp"><span class="pl-name">Cheeks</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">360&nbsp;zł</span></li>
+              </ul>
+            </div>
+            <div class="cat-panel" role="tabpanel" id="p-cialo" aria-labelledby="t-cialo" hidden>
+              <ul class="pl">
+                <li data-img="assets/img/uslugi/pepek.webp"><span class="pl-name">Pępek</span><span class="pl-age mono" title="Wiek minimalny">15+</span><span class="pl-price">170&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/48.webp"><span class="pl-name">Sutek</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">170&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/48.webp"><span class="pl-name">Sutki × 2</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">320&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/46.webp"><span class="pl-name">Sternum</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">200&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/42.webp"><span class="pl-name">Surface bar</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">200&nbsp;zł</span></li>
+                <li data-img="assets/img/uslugi/44.webp"><span class="pl-name">Microdermal</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">200&nbsp;zł</span></li>
+                <li><span class="pl-name">Intymne — Panie</span><span class="pl-age mono" title="Wiek minimalny">18+</span><span class="pl-price">250&nbsp;zł</span></li>
+              </ul>
+            </div>
+            <div class="cat-panel" role="tabpanel" id="p-serwis" aria-labelledby="t-serwis" hidden>
+              <ul class="pl">
+                <li><span class="pl-name">Konsultacja po wykorzystaniu voucherów</span><span class="pl-age mono"></span><span class="pl-price">20&nbsp;zł</span></li>
+                <li><span class="pl-name">Konsultacja przekłucia z innego studia</span><span class="pl-age mono"></span><span class="pl-price">50&nbsp;zł</span></li>
+                <li><span class="pl-name">Skrócenie kolczyka</span><span class="pl-age mono"></span><span class="pl-price">40&nbsp;zł</span></li>
+                <li><span class="pl-name">Wydłużenie kolczyka</span><span class="pl-age mono"></span><span class="pl-price">40&nbsp;zł</span></li>
+                <li><span class="pl-name">Zmiana na biżuterię kupioną u nas</span><span class="pl-age mono"></span><span class="pl-price">20&nbsp;zł</span></li>
+                <li><span class="pl-name">Zmiana na własną biżuterię</span><span class="pl-age mono"></span><span class="pl-price">30&nbsp;zł</span></li>
+                <li><span class="pl-name">Przełożenie kolczyka pinem</span><span class="pl-age mono"></span><span class="pl-price">50&nbsp;zł</span></li>
+                <li><span class="pl-name">Przykręcenie zagubionej kuleczki</span><span class="pl-age mono"></span><span class="pl-price">30&nbsp;zł</span></li>
+                <li><span class="pl-name">Usunięcie kolczyka</span><span class="pl-age mono"></span><span class="pl-price">40&nbsp;zł</span></li>
+                <li><span class="pl-name">Usunięcie microdermala</span><span class="pl-age mono"></span><span class="pl-price">50&nbsp;zł</span></li>
+                <li><span class="pl-name">Kontrola przekłuć intymnych</span><span class="pl-age mono"></span><span class="pl-price">20&nbsp;zł</span></li>
+              </ul>
+            </div>
+            <div class="prices-foot">
+              <a class="btn" href="https://booksy.com/pl-pl/6400_piercing-beauty-maria-twarowska_tatuaz-i-piercing_23280_lodz" target="_blank" rel="noopener">Zarezerwuj termin na Booksy <span aria-hidden="true">↗</span></a>
+              <p class="mono">Ceny wg Booksy · 12/2026</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- ============ ZESPÓŁ ============ -->
-    <section class="section section--sage" id="zespol">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Zespół</p>
-          <h2>Poznaj <em>naszych piercerów</em></h2>
-        </header>
+    <!-- ===================== ZESPÓŁ ===================== -->
+    <section class="team" id="zespol" aria-labelledby="zespol-title">
+      <div class="wrap">
+        <p class="mono label"><span>04</span> Zespół</p>
 
         <article class="founder">
-          <div class="ph ph--portrait founder-photo" role="img" aria-label="Miejsce na zdjęcie: Maria Twarowska"><span class="ph-initial">M</span></div>
+          <figure class="founder-photo">
+            <img src="assets/img/team/maria-duze.webp" alt="Maria Twarowska" width="900" height="1125" loading="lazy">
+          </figure>
           <div class="founder-copy">
-            <p class="person-role">Założycielka studia · przekłucia zaawansowane</p>
-            <h3>Maria Twarowska</h3>
-            <p>Piercingiem zajmuje się zawodowo od ponad 10 lat — od przekłuć podstawowych po najbardziej zaawansowane. W pracy stawia na bezpieczeństwo, sterylność, anatomię i dobór odpowiedniej biżuterii.</p>
-            <p>Ukończyła kursy APP (Association of Professional Piercers) m.in. z zakresu sterylizacji i standardów biżuterii startowej, a także szkolenia z piercingu języka, sutków i microdermali. Współorganizuje Łódzkie Warsztaty Piercingu i szkoli przyszłych piercerów.</p>
+            <p class="mono">Założycielka · przekłucia zaawansowane</p>
+            <h2 id="zespol-title" class="h-xl">Maria <em>Twarowska</em></h2>
+            <p class="founder-lead">Piercingiem zajmuje się zawodowo od ponad dziesięciu lat — od pierwszego płatka po najbardziej wymagające przekłucia. Uczy, ale sama wciąż jeździ na szkolenia, bo piercing wymaga ciągłego rozwoju.</p>
+            <ul class="creds mono">
+              <li><span>APP</span>Kursy Association of Professional Piercers: sterylizacja, patogeny krwiopochodne, standardy biżuterii startowej</li>
+              <li><span>ŁWP</span>Współorganizatorka Łódzkich Warsztatów Piercingu</li>
+              <li><span>ISO&nbsp;9001</span>Certyfikowany system jakości szkoleń</li>
+              <li><span>+</span>Szkolenia: język, sutki, microdermale, biobezpieczeństwo</li>
+            </ul>
           </div>
         </article>
 
-        <ul class="team">
-          <li class="person">
-            <div class="ph ph--portrait" role="img" aria-label="Miejsce na zdjęcie: Helena"><span class="ph-initial">H</span></div>
+        <ul class="crew">
+          <li>
+            <figure><img src="assets/img/team/helena.webp" alt="Helena" width="640" height="800" loading="lazy"></figure>
+            <p class="mono">Medusa Piercing</p>
             <h3>Helena</h3>
-            <p class="person-role">Medusa Piercing</p>
-            <p>Kurs podstawowy w naszym studiu pod okiem Marii Twarowskiej i Maxa Alvesa. Setki przekłuć podstawowych, kurs septum, dwie edycje Łódzkich Warsztatów Piercingu.</p>
-            <a class="person-ig" href="https://www.instagram.com/medusa.piercing._/" target="_blank" rel="noopener">@medusa.piercing._</a>
+            <p class="crew-bio">Kurs w naszym studiu pod okiem Marii i Maxa Alvesa. Setki przekłuć, dwie edycje ŁWP.</p>
+            <a class="crew-ig mono" href="https://www.instagram.com/medusa.piercing._/" target="_blank" rel="noopener">@medusa.piercing._ ↗</a>
           </li>
-          <li class="person">
-            <div class="ph ph--portrait" role="img" aria-label="Miejsce na zdjęcie: Dobrusia"><span class="ph-initial">D</span></div>
+          <li>
+            <figure><img src="assets/img/team/dobrusia.webp" alt="Dobrusia" width="640" height="800" loading="lazy"></figure>
+            <p class="mono">Makabra Piercing</p>
             <h3>Dobrusia</h3>
-            <p class="person-role">Makabra Piercing</p>
-            <p>Kurs piercingu, kurs „Dezynfekcja i sterylizacja” i praktyki w naszym studiu. Szkoliła się z septum u Maxa Alvesa i z mikrodermali u Fernando Silvy.</p>
-            <a class="person-ig" href="https://www.instagram.com/makabrapiercing_/" target="_blank" rel="noopener">@makabrapiercing_</a>
+            <p class="crew-bio">Kurs dezynfekcji i sterylizacji, septum u Maxa Alvesa, microdermale u Fernando Silvy.</p>
+            <a class="crew-ig mono" href="https://www.instagram.com/makabrapiercing_/" target="_blank" rel="noopener">@makabrapiercing_ ↗</a>
           </li>
-          <li class="person">
-            <div class="ph ph--portrait" role="img" aria-label="Miejsce na zdjęcie: Julia"><span class="ph-initial">J</span></div>
+          <li>
+            <figure><img src="assets/img/team/julia.webp" alt="Julia" width="640" height="800" loading="lazy"></figure>
+            <p class="mono">Converse Piercing</p>
             <h3>Julia</h3>
-            <p class="person-role">Converse Piercing</p>
-            <p>Zaczynała jako klientka naszego studia. Praktyki i kurs podstawowy u Marii Twarowskiej. Dokładna, uważna i spokojna — a to w piercingu ma ogromne znaczenie.</p>
+            <p class="crew-bio">Zaczynała jako nasza klientka. Dziś dokładna, spokojna piercerka z naszego zespołu.</p>
           </li>
-          <li class="person">
-            <div class="ph ph--portrait" role="img" aria-label="Miejsce na zdjęcie: Lena"><span class="ph-initial">L</span></div>
+          <li>
+            <figure><img src="assets/img/team/lena.webp" alt="Lena" width="640" height="800" loading="lazy"></figure>
+            <p class="mono">Needlekitty</p>
             <h3>Lena</h3>
-            <p class="person-role">Needlekitty</p>
-            <p>Kurs i praktyki w naszym studiu, kurs septum z Maxem Alvesem. Jest też naszą studyjną fotografką — wie, że przekłucie ma być bezpieczne i dobrze wyglądać.</p>
+            <p class="crew-bio">Kurs septum z Maxem Alvesem. Też nasza studyjna fotografka — stąd oko do kompozycji.</p>
           </li>
-          <li class="person">
-            <div class="ph ph--portrait" role="img" aria-label="Miejsce na zdjęcie: Angelika"><span class="ph-initial">A</span></div>
+          <li>
+            <figure><img src="assets/img/team/angelika.webp" alt="Angelika" width="640" height="800" loading="lazy"></figure>
+            <p class="mono">A. Wiśniewska Piercing</p>
             <h3>Angelika</h3>
-            <p class="person-role">A. Wiśniewska Piercing</p>
-            <p>Kurs w 2025 roku i praktyki w naszym studiu. Setki przekłuć podstawowych, rozwija się w przekłuciach zaawansowanych pod okiem Marii.</p>
-            <a class="person-ig" href="https://www.instagram.com/a.wisniewska.piercing/" target="_blank" rel="noopener">@a.wisniewska.piercing</a>
+            <p class="crew-bio">Setki przekłuć podstawowych, szkoli się w zaawansowanych pod okiem Marii.</p>
+            <a class="crew-ig mono" href="https://www.instagram.com/a.wisniewska.piercing/" target="_blank" rel="noopener">@a.wisniewska.piercing ↗</a>
           </li>
-          <li class="person">
-            <div class="ph ph--portrait" role="img" aria-label="Miejsce na zdjęcie: Justyna"><span class="ph-initial">J</span></div>
+          <li>
+            <figure><img src="assets/img/team/justyna.webp" alt="Justyna" width="640" height="800" loading="lazy"></figure>
+            <p class="mono">Adore Piercing</p>
             <h3>Justyna</h3>
-            <p class="person-role">Adore Piercing</p>
-            <p>Kurs podstawowy i praktyki w naszych studiach. Obecnie wykonuje głównie przekłucia podstawowe — dokładnie i odpowiedzialnie.</p>
+            <p class="crew-bio">Od lipca w zespole. Przekłucia podstawowe — dokładnie i odpowiedzialnie.</p>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- ============ CENNIK ============ -->
-    <section class="section" id="cennik">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Cennik</p>
-          <h2>Przekłucia <em>i&nbsp;usługi</em></h2>
-          <p class="section-lead">W cenie każdego przekłucia: biżuteria z tytanu, zestaw startowy do pielęgnacji, pisemne zalecenia i voucher na 2 bezpłatne kontrole.</p>
-        </header>
-
-        <div class="tabs" role="tablist" aria-label="Kategorie przekłuć">
-          <button class="tab" role="tab" aria-selected="true" aria-controls="tab-ucho" id="t-ucho">Ucho</button>
-          <button class="tab" role="tab" aria-selected="false" aria-controls="tab-nos" id="t-nos" tabindex="-1">Nos</button>
-          <button class="tab" role="tab" aria-selected="false" aria-controls="tab-usta" id="t-usta" tabindex="-1">Usta i język</button>
-          <button class="tab" role="tab" aria-selected="false" aria-controls="tab-twarz" id="t-twarz" tabindex="-1">Brwi i twarz</button>
-          <button class="tab" role="tab" aria-selected="false" aria-controls="tab-cialo" id="t-cialo" tabindex="-1">Ciało</button>
-          <button class="tab" role="tab" aria-selected="false" aria-controls="tab-serwis" id="t-serwis" tabindex="-1">Serwis</button>
+    <!-- ===================== PIELĘGNACJA ===================== -->
+    <section class="care" id="pielegnacja" aria-labelledby="care-title">
+      <div class="wrap care-grid">
+        <div class="care-head">
+          <p class="mono label"><span>05</span> Pielęgnacja</p>
+          <h2 id="care-title" class="h-xl">Po <em>przekłuciu</em></h2>
+          <p>Wychodzisz od nas z&nbsp;zestawem startowym, pisemnymi zaleceniami i&nbsp;voucherem na dwie kontrole. Tu najważniejsze zasady w&nbsp;skrócie.</p>
         </div>
 
-        <!-- Ceny przepisane z Booksy (grudzień 2026) -->
-        <div class="tab-panel" role="tabpanel" id="tab-ucho" aria-labelledby="t-ucho">
-          <ul class="price-list">
-            <li><span class="price-name">Przekłucie 1 płatka ucha<span class="price-age">od 7 lat</span></span><span class="price">130 zł</span></li>
-            <li><span class="price-name">Przekłucie 2 płatków uszu<span class="price-age">od 7 lat</span></span><span class="price">260 zł</span></li>
-            <li><span class="price-name">Helix<span class="price-age">od 13 lat</span></span><span class="price">150 zł</span></li>
-            <li><span class="price-name">Forward helix<span class="price-age">od 15 lat</span></span><span class="price">150 zł</span></li>
-            <li><span class="price-name">Vertical helix<span class="price-age">od 15 lat</span></span><span class="price">160 zł</span></li>
-            <li><span class="price-name">Hidden helix</span><span class="price">150 zł</span></li>
-            <li><span class="price-name">Tragus<span class="price-age">od 14 lat</span></span><span class="price">150 zł</span></li>
-            <li><span class="price-name">Anti-tragus<span class="price-age">od 15 lat</span></span><span class="price">170 zł</span></li>
-            <li><span class="price-name">Conch<span class="price-age">od 13 lat</span></span><span class="price">150 zł</span></li>
-            <li><span class="price-name">Rook<span class="price-age">od 15 lat</span></span><span class="price">150 zł</span></li>
-            <li><span class="price-name">Flat<span class="price-age">od 14 lat</span></span><span class="price">150 zł</span></li>
-            <li><span class="price-name">Daith<span class="price-age">od 15 lat</span></span><span class="price">160 zł</span></li>
-            <li><span class="price-name">Snug<span class="price-age">od 15 lat</span></span><span class="price">160 zł</span></li>
-            <li><span class="price-name">Transverse lobe<span class="price-age">od 15 lat</span></span><span class="price">170 zł</span></li>
-            <li><span class="price-name">Ragnar<span class="price-age">od 15 lat</span></span><span class="price">170 zł</span></li>
-            <li><span class="price-name">Industrial<span class="price-age">od 16 lat</span></span><span class="price">180 zł</span></li>
-            <li><span class="price-name">Orbital<span class="price-age">od 18 lat</span></span><span class="price">300 zł</span></li>
-            <li><span class="price-name">UFO<span class="price-age">od 18 lat</span></span><span class="price">300 zł</span></li>
-            <li><span class="price-name">Surface tragus<span class="price-age">od 18 lat</span></span><span class="price">200 zł</span></li>
-            <li><span class="price-name">Ear styling — zaplanowanie kompozycji przekłuć i biżuterii</span><span class="price">100 zł</span></li>
-          </ul>
-        </div>
-        <div class="tab-panel" role="tabpanel" id="tab-nos" aria-labelledby="t-nos" hidden>
-          <ul class="price-list">
-            <li><span class="price-name">Nostril<span class="price-age">od 14 lat</span></span><span class="price">150 zł</span></li>
-            <li><span class="price-name">Septum<span class="price-age">od 14 lat</span></span><span class="price">150 zł</span></li>
-            <li><span class="price-name">Bridge<span class="price-age">od 18 lat</span></span><span class="price">180 zł</span></li>
-          </ul>
-        </div>
-        <div class="tab-panel" role="tabpanel" id="tab-usta" aria-labelledby="t-usta" hidden>
-          <ul class="price-list">
-            <li><span class="price-name">Język<span class="price-age">od 15 lat</span></span><span class="price">170 zł</span></li>
-            <li><span class="price-name">Venom<span class="price-age">od 18 lat</span></span><span class="price">350 zł</span></li>
-            <li><span class="price-name">Vertical labret<span class="price-age">od 15 lat</span></span><span class="price">170 zł</span></li>
-            <li><span class="price-name">Central labret<span class="price-age">od 15 lat</span></span><span class="price">170 zł</span></li>
-            <li><span class="price-name">Side labret<span class="price-age">od 16 lat</span></span><span class="price">170 zł</span></li>
-            <li><span class="price-name">Lip ring</span><span class="price">170 zł</span></li>
-            <li><span class="price-name">Horizontal lip</span><span class="price">200 zł</span></li>
-            <li><span class="price-name">Jestrum<span class="price-age">od 16 lat</span></span><span class="price">170 zł</span></li>
-            <li><span class="price-name">Monroe / Madonna<span class="price-age">od 16 lat</span></span><span class="price">170 zł</span></li>
-            <li><span class="price-name">Medusa<span class="price-age">od 15 lat</span></span><span class="price">170 zł</span></li>
-            <li><span class="price-name">Smiley / Frowney<span class="price-age">od 16 lat</span></span><span class="price">160 zł</span></li>
-            <li><span class="price-name">Ashley<span class="price-age">od 18 lat</span></span><span class="price">170 zł</span></li>
-            <li><span class="price-name">Spider bites<span class="price-age">od 16 lat</span></span><span class="price">340 zł</span></li>
-            <li><span class="price-name">Snake bites<span class="price-age">od 18 lat</span></span><span class="price">340 zł</span></li>
-            <li><span class="price-name">Angel bites<span class="price-age">od 18 lat</span></span><span class="price">340 zł</span></li>
-            <li><span class="price-name">Dahlia bites<span class="price-age">od 18 lat</span></span><span class="price">340 zł</span></li>
-            <li><span class="price-name">Angel fangs — podwójne przekłucie górnej wargi<span class="price-age">od 18 lat</span></span><span class="price">380 zł</span></li>
-          </ul>
-        </div>
-        <div class="tab-panel" role="tabpanel" id="tab-twarz" aria-labelledby="t-twarz" hidden>
-          <ul class="price-list">
-            <li><span class="price-name">Brew<span class="price-age">od 15 lat</span></span><span class="price">160 zł</span></li>
-            <li><span class="price-name">Anti eyebrow<span class="price-age">od 18 lat</span></span><span class="price">200 zł</span></li>
-            <li><span class="price-name">Cheeks (policzki)<span class="price-age">od 18 lat</span></span><span class="price">360 zł</span></li>
-          </ul>
-        </div>
-        <div class="tab-panel" role="tabpanel" id="tab-cialo" aria-labelledby="t-cialo" hidden>
-          <ul class="price-list">
-            <li><span class="price-name">Pępek<span class="price-age">od 15 lat</span></span><span class="price">170 zł</span></li>
-            <li><span class="price-name">Sutek<span class="price-age">od 18 lat</span></span><span class="price">170 zł</span></li>
-            <li><span class="price-name">Sutki ×2<span class="price-age">od 18 lat</span></span><span class="price">320 zł</span></li>
-            <li><span class="price-name">Sternum<span class="price-age">od 18 lat</span></span><span class="price">200 zł</span></li>
-            <li><span class="price-name">Surface bar (powierzchniowe)<span class="price-age">od 18 lat</span></span><span class="price">200 zł</span></li>
-            <li><span class="price-name">Microdermal<span class="price-age">od 18 lat</span></span><span class="price">200 zł</span></li>
-            <li><span class="price-name">Intymne — Panie<span class="price-age">od 18 lat</span></span><span class="price">250 zł</span></li>
-          </ul>
-        </div>
-        <div class="tab-panel" role="tabpanel" id="tab-serwis" aria-labelledby="t-serwis" hidden>
-          <ul class="price-list">
-            <li><span class="price-name">Dodatkowa konsultacja (po wykorzystaniu voucherów)</span><span class="price">20 zł</span></li>
-            <li><span class="price-name">Konsultacja przekłucia wykonanego w innym studiu</span><span class="price">50 zł</span></li>
-            <li><span class="price-name">Skrócenie kolczyka</span><span class="price">40 zł</span></li>
-            <li><span class="price-name">Wydłużenie kolczyka</span><span class="price">40 zł</span></li>
-            <li><span class="price-name">Zmiana na biżuterię kupioną u nas</span><span class="price">20 zł</span></li>
-            <li><span class="price-name">Zmiana kolczyka na własną biżuterię</span><span class="price">30 zł</span></li>
-            <li><span class="price-name">Przełożenie kolczyka pinem</span><span class="price">50 zł</span></li>
-            <li><span class="price-name">Przykręcenie zagubionej kuleczki</span><span class="price">30 zł</span></li>
-            <li><span class="price-name">Usunięcie kolczyka</span><span class="price">40 zł</span></li>
-            <li><span class="price-name">Usunięcie microdermala</span><span class="price">50 zł</span></li>
-            <li><span class="price-name">Kontrola przekłuć intymnych</span><span class="price">20 zł</span></li>
-          </ul>
-        </div>
+        <ol class="steps">
+          <li><span class="mono">Zawsze</span><h3>Czyste ręce</h3><p>Zanim dotkniesz okolicy przekłucia, dokładnie umyj ręce.</p></li>
+          <li><span class="mono">2× dziennie</span><h3>Przemywanie</h3><p>Preparatem z&nbsp;zestawu startowego. Osuszaj jednorazowym ręcznikiem papierowym.</p></li>
+          <li><span class="mono">Przez cały czas</span><h3>Nie kręć kolczykiem</h3><p>Nie obracaj i&nbsp;nie wyjmuj biżuterii w&nbsp;trakcie gojenia — to tylko podrażnia ranę.</p></li>
+          <li><span class="mono">Pierwsze tygodnie</span><h3>Bez basenu i&nbsp;sauny</h3><p>Unikaj basenu, sauny, jacuzzi i&nbsp;kąpieli w&nbsp;jeziorze.</p></li>
+          <li><span class="mono">Gdy zejdzie opuchlizna</span><h3>Kontrola</h3><p>Sprawdzimy przekłucie i&nbsp;w&nbsp;razie potrzeby skrócimy kolczyk. Dwie kontrole masz w&nbsp;cenie.</p></li>
+        </ol>
 
-        <p class="price-note">
-          Wiek przy przekłuciu to wiek minimalny. Wolne terminy i aktualne ceny znajdziesz na
-          <a href="https://booksy.com/pl-pl/6400_piercing-beauty-maria-twarowska_tatuaz-i-piercing_23280_lodz" target="_blank" rel="noopener">Booksy</a>.
-        </p>
+        <aside class="heal" aria-labelledby="heal-title">
+          <h3 id="heal-title" class="mono">Orientacyjny czas gojenia</h3>
+          <dl>
+            <div><dt>Płatek ucha</dt><dd>6–8 tyg.</dd></div>
+            <div><dt>Chrząstka ucha</dt><dd>6–12 mies.</dd></div>
+            <div><dt>Nostril</dt><dd>4–6 mies.</dd></div>
+            <div><dt>Septum</dt><dd>2–3 mies.</dd></div>
+            <div><dt>Język</dt><dd>4–6 tyg.</dd></div>
+            <div><dt>Pępek</dt><dd>6–12 mies.</dd></div>
+          </dl>
+          <p>Gojenie jest sprawą indywidualną. Coś Cię niepokoi? Zadzwoń — <a href="tel:+48796396300">796&nbsp;396&nbsp;300</a>.</p>
+        </aside>
       </div>
     </section>
 
-    <!-- ============ GALERIA ============ -->
-    <section class="section section--ink" id="galeria">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Galeria</p>
-          <h2>Nasze <em>prace</em></h2>
-        </header>
-
-        <!-- Zdjęcia: zamień każdy .ph na <img src="assets/img/galeria/01.jpg" alt="Opis przekłucia" loading="lazy"> -->
-        <ul class="gallery">
-          <li><div class="ph ph--square" role="img" aria-label="Miejsce na zdjęcie pracy"><span class="ph-label">Praca 1</span></div></li>
-          <li><div class="ph ph--square" role="img" aria-label="Miejsce na zdjęcie pracy"><span class="ph-label">Praca 2</span></div></li>
-          <li><div class="ph ph--square" role="img" aria-label="Miejsce na zdjęcie pracy"><span class="ph-label">Praca 3</span></div></li>
-          <li><div class="ph ph--square" role="img" aria-label="Miejsce na zdjęcie pracy"><span class="ph-label">Praca 4</span></div></li>
-          <li><div class="ph ph--square" role="img" aria-label="Miejsce na zdjęcie pracy"><span class="ph-label">Praca 5</span></div></li>
-          <li><div class="ph ph--square" role="img" aria-label="Miejsce na zdjęcie pracy"><span class="ph-label">Praca 6</span></div></li>
-          <li><div class="ph ph--square" role="img" aria-label="Miejsce na zdjęcie pracy"><span class="ph-label">Praca 7</span></div></li>
-          <li><div class="ph ph--square" role="img" aria-label="Miejsce na zdjęcie pracy"><span class="ph-label">Praca 8</span></div></li>
-        </ul>
-
-        <div class="center">
-          <a class="btn btn--light" href="https://www.instagram.com/piercing.beauty.lodz/" target="_blank" rel="noopener">
-            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-            Więcej na Instagramie
-          </a>
+    <!-- ===================== FAQ ===================== -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div>
+          <p class="mono label"><span>—</span> Pytania</p>
+          <h2 id="faq-title" class="h-lg">Zanim <em>przyjdziesz</em></h2>
         </div>
-      </div>
-    </section>
-
-    <!-- ============ PIELĘGNACJA ============ -->
-    <section class="section" id="pielegnacja">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Pielęgnacja</p>
-          <h2>Jak dbać <em>o&nbsp;nowe przekłucie</em></h2>
-          <p class="section-lead">Po zabiegu dostaniesz od nas pisemne „Zalecenia po Body Piercingu”. Najważniejsze zasady w skrócie:</p>
-        </header>
-
-        <div class="care">
-          <ol class="care-steps">
-            <li>
-              <h3>Czyste ręce</h3>
-              <p>Zanim dotkniesz okolicy przekłucia, zawsze dokładnie umyj ręce.</p>
-            </li>
-            <li>
-              <h3>Przemywanie</h3>
-              <p>Przemywaj przekłucie dwa razy dziennie preparatem z zestawu startowego i delikatnie osuszaj jednorazowym ręcznikiem papierowym.</p>
-            </li>
-            <li>
-              <h3>Nie kręć biżuterią</h3>
-              <p>Nie obracaj i nie wyjmuj kolczyka w trakcie gojenia — to tylko podrażnia ranę.</p>
-            </li>
-            <li>
-              <h3>Bez basenu i sauny</h3>
-              <p>Przez pierwsze tygodnie unikaj basenu, sauny, jacuzzi i kąpieli w jeziorze.</p>
-            </li>
-            <li>
-              <h3>Wizyta kontrolna</h3>
-              <p>Z vouchera masz 2 bezpłatne kontrole. Gdy opuchlizna zejdzie, sprawdzimy przekłucie i w razie potrzeby skrócimy kolczyk.</p>
-            </li>
-          </ol>
-
-          <aside class="care-times" aria-labelledby="gojenie">
-            <h3 id="gojenie">Orientacyjny czas gojenia</h3>
-            <dl>
-              <div><dt>Płatek ucha</dt><dd>6–8 tygodni</dd></div>
-              <div><dt>Chrząstka ucha</dt><dd>6–12 miesięcy</dd></div>
-              <div><dt>Nostril</dt><dd>4–6 miesięcy</dd></div>
-              <div><dt>Septum</dt><dd>2–3 miesiące</dd></div>
-              <div><dt>Język</dt><dd>4–6 tygodni</dd></div>
-              <div><dt>Pępek</dt><dd>6–12 miesięcy</dd></div>
-            </dl>
-            <p class="small">Czas gojenia jest sprawą indywidualną. Jeśli coś Cię niepokoi — napisz lub zadzwoń, pomożemy.</p>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ FAQ ============ -->
-    <section class="section section--cream" id="faq">
-      <div class="container container--narrow">
-        <header class="section-head">
-          <p class="eyebrow">FAQ</p>
-          <h2>Najczęstsze <em>pytania</em></h2>
-        </header>
-
-        <div class="faq">
+        <div class="faq-list">
           <details>
             <summary>Czy przekłucie boli?</summary>
-            <p>To krótka chwila — samo przekłucie trwa sekundę. Odczucia zależą od miejsca i Twojej wrażliwości, ale większość klientów mówi, że było mniej strasznie, niż się spodziewali. Przez cały czas mówimy, co robimy, więc nic Cię nie zaskoczy.</p>
+            <p>To krótka chwila — samo przekłucie trwa sekundę. Odczucia zależą od miejsca i&nbsp;Twojej wrażliwości. Przez cały czas mówimy, co robimy, więc nic Cię nie zaskoczy.</p>
           </details>
           <details>
-            <summary>Co jest wliczone w cenę?</summary>
-            <p>Samo przekłucie, biżuteria z tytanu chirurgicznego, zestaw startowy do pielęgnacji, pisemne „Zalecenia po Body Piercingu” oraz voucher na 2 bezpłatne kontrole po przekłuciu.</p>
+            <summary>Co jest wliczone w&nbsp;cenę?</summary>
+            <p>Przekłucie, biżuteria z&nbsp;tytanu chirurgicznego / implantacyjnego, zestaw startowy do pielęgnacji, pisemne „Zalecenia po Body Piercingu” i&nbsp;voucher na 2&nbsp;bezpłatne kontrole.</p>
           </details>
           <details>
-            <summary>Czy osoba niepełnoletnia może się przekłuć?</summary>
-            <!-- DO POTWIERDZENIA przez studio -->
-            <p>Tak, ale minimalny wiek zależy od przekłucia — podajemy go przy każdej pozycji w cenniku (np. płatek ucha od 7 lat, helix od 13 lat, większość przekłuć od 15 lat). Osoby niepełnoletnie przychodzą z rodzicem lub opiekunem prawnym. Zabierz ze sobą dokument tożsamości.</p>
+            <summary>Od ilu lat można się przekłuć?</summary>
+            <!-- DO POTWIERDZENIA przez studio: zasady dla niepełnoletnich -->
+            <p>To zależy od przekłucia — wiek minimalny podajemy przy każdej pozycji w&nbsp;cenniku (płatek ucha od 7&nbsp;lat, helix od 13, większość przekłuć od 15). Osoby niepełnoletnie przychodzą z&nbsp;rodzicem lub opiekunem prawnym. Zabierz dokument tożsamości.</p>
           </details>
           <details>
             <summary>Jak przygotować się do wizyty?</summary>
-            <p>Zjedz posiłek przed wizytą, wyśpij się i nie pij alkoholu dzień wcześniej. Weź ze sobą dokument tożsamości. Jeśli masz pytania co do konkretnego przekłucia — zadzwoń, doradzimy.</p>
+            <p>Zjedz posiłek, wyśpij się i&nbsp;nie pij alkoholu dzień wcześniej. Weź dokument tożsamości. Nie wiesz, co wybrać? Umów ear styling — zaplanujemy kompozycję razem.</p>
           </details>
           <details>
-            <summary>Jak się umówić?</summary>
-            <p>Najprościej przez <a href="https://booksy.com/pl-pl/6400_piercing-beauty-maria-twarowska_tatuaz-i-piercing_23280_lodz" target="_blank" rel="noopener">Booksy</a> — od razu widzisz wolne terminy. Możesz też zadzwonić: <a href="tel:+48796396300">796 396 300</a>.</p>
+            <summary>Przekłucie robione gdzie indziej — pomożecie?</summary>
+            <p>Tak. Umów konsultację przekłucia wykonanego w&nbsp;innym studiu — obejrzymy je i&nbsp;doradzimy, co dalej.</p>
           </details>
           <details>
             <summary>Czy robicie tatuaże?</summary>
-            <p>Nie. Skupiamy się wyłącznie na piercingu — to jedyna rzecz, którą robimy, i robimy ją od ponad 10 lat.</p>
-          </details>
-          <details>
-            <summary>Kiedy mogę zmienić kolczyk na inny?</summary>
-            <p>Dopiero po pełnym wygojeniu. Na wizycie kontrolnej sprawdzimy przekłucie i podpowiemy, kiedy można bezpiecznie zmienić biżuterię — wymianę możesz zrobić u nas.</p>
+            <p>Nie. Zajmujemy się wyłącznie piercingiem — i&nbsp;robimy to od ponad dziesięciu lat.</p>
           </details>
         </div>
       </div>
     </section>
 
-    <!-- ============ OPINIE ============ -->
-    <section class="section" id="opinie">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Opinie</p>
-          <h2>Ponad 5 tysięcy <em>opinii klientów</em></h2>
-        </header>
-
-        <ul class="ratings">
-          <li class="rating">
-            <span class="rating-source">Booksy</span>
-            <strong class="rating-score">5,0<span>/5</span></strong>
-            <span class="rating-stars" aria-hidden="true">★★★★★</span>
-            <span class="rating-count">ponad 4 tys. opinii</span>
-            <a href="https://booksy.com/pl-pl/6400_piercing-beauty-maria-twarowska_tatuaz-i-piercing_23280_lodz" target="_blank" rel="noopener">Zobacz opinie</a>
-          </li>
-          <li class="rating">
-            <span class="rating-source">Google</span>
-            <strong class="rating-score">4,9<span>/5</span></strong>
-            <span class="rating-stars" aria-hidden="true">★★★★★</span>
-            <span class="rating-count">754 opinie</span>
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Piercing%20%26%20Beauty%20Maria%20Twarowska%20Kopernika%2062%2F3%20%C5%81%C3%B3d%C5%BA" target="_blank" rel="noopener">Zobacz opinie</a>
-          </li>
-          <li class="rating">
-            <span class="rating-source">Facebook</span>
-            <strong class="rating-score">98<span>%</span></strong>
-            <span class="rating-stars rating-stars--text">poleca</span>
-            <span class="rating-count">243 opinie</span>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ KURSY ============ -->
-    <section class="section section--ink courses" id="kursy">
-      <div class="container courses-inner">
-        <div>
-          <p class="eyebrow">Kursy piercingu</p>
-          <h2>Chcesz zostać <em>piercerem?</em></h2>
-          <p>Szkolimy wyłącznie z przekłuwania ciała i przekazujemy doświadczenie z ponad 100 tysięcy wykonanych przekłuć. Nasze szkolenia działają w certyfikowanym systemie zarządzania jakością ISO&nbsp;9001.</p>
-          <p>Organizujemy też Łódzkie Warsztaty Piercingu — wydarzenie edukacyjne dla piercerów z udziałem specjalistów z Polski i ze świata.</p>
-        </div>
-        <div class="courses-actions">
-          <a class="btn btn--light btn--lg" href="tel:+48739003788">
-            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
-            Kursy: 739 003 788
-          </a>
-          <!-- TODO: link do strony Łódzkich Warsztatów Piercingu -->
+    <!-- ===================== SZKOLENIA ===================== -->
+    <section class="academy" id="szkolenia" aria-labelledby="academy-title">
+      <div class="wrap academy-grid">
+        <p class="mono label label--light"><span>—</span> Szkolenia</p>
+        <h2 id="academy-title" class="h-xl">Uczymy <em>piercerów</em></h2>
+        <div class="academy-copy">
+          <p>Kursy piercingu prowadzone przez Marię Twarowską, w&nbsp;certyfikowanym systemie jakości ISO&nbsp;9001. Większość naszego zespołu zaczynała właśnie u&nbsp;nas.</p>
+          <p>Organizujemy też <strong>Łódzkie Warsztaty Piercingu</strong> — wydarzenie edukacyjne, na którym uczą m.in. Max Alves, Fernando Silva, Daniel Rodrigo, Anja i&nbsp;Nina Falci.</p>
+          <a class="btn btn--light" href="tel:+48739003788">Zapytaj o kurs: 739&nbsp;003&nbsp;788</a>
         </div>
       </div>
     </section>
 
-    <!-- ============ KONTAKT ============ -->
-    <section class="section" id="kontakt">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Kontakt</p>
-          <h2>Zapraszamy <em>do Tobaco Park</em></h2>
-        </header>
+    <!-- ===================== KONTAKT ===================== -->
+    <section class="contact" id="kontakt" aria-labelledby="kontakt-title">
+      <div class="wrap">
+        <p class="mono label"><span>06</span> Kontakt</p>
+        <h2 id="kontakt-title" class="address">Kopernika <em>62/3</em></h2>
+        <p class="mono address-sub">90-553 Łódź · Tobaco Park · 51.7582° N, 19.4383° E</p>
 
-        <div class="contact">
-          <div class="contact-info">
-            <ul class="contact-list">
-              <li>
-                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
-                <div>
-                  <strong>ul. Mikołaja Kopernika 62 lok. 3</strong><br>
-                  90-553 Łódź · Tobaco Park
-                </div>
-              </li>
-              <li>
-                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
-                <div><a href="tel:+48796396300"><strong>796 396 300</strong></a></div>
-              </li>
-              <li>
-                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-                <div><a href="mailto:twarowska.beauty@gmail.com">twarowska.beauty@gmail.com</a></div>
-              </li>
-              <li>
-                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-                <div><a href="https://www.instagram.com/piercing.beauty.lodz/" target="_blank" rel="noopener">@piercing.beauty.lodz</a></div>
-              </li>
+        <div class="contact-grid">
+          <div class="contact-col">
+            <h3 class="mono">Godziny <span class="status" data-open-status>—</span></h3>
+            <table class="hours">
+              <tbody>
+                <tr data-day="1"><th scope="row">Poniedziałek</th><td>10:30–19:00</td></tr>
+                <tr data-day="2"><th scope="row">Wtorek</th><td>10:30–19:00</td></tr>
+                <tr data-day="3"><th scope="row">Środa</th><td>10:30–19:00</td></tr>
+                <tr data-day="4"><th scope="row">Czwartek</th><td>10:30–19:00</td></tr>
+                <tr data-day="5"><th scope="row">Piątek</th><td>10:30–19:00</td></tr>
+                <tr data-day="6"><th scope="row">Sobota</th><td>9:00–15:00</td></tr>
+                <tr data-day="0"><th scope="row">Niedziela</th><td>9:00–14:00</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="contact-col">
+            <h3 class="mono">Kontakt</h3>
+            <ul class="contact-links">
+              <li><a href="tel:+48796396300"><span class="mono">Tel.</span>796 396 300</a></li>
+              <li><a href="mailto:twarowska.beauty@gmail.com"><span class="mono">E-mail</span>twarowska.beauty@gmail.com</a></li>
+              <li><a href="https://www.instagram.com/piercing.beauty.lodz/" target="_blank" rel="noopener"><span class="mono">Instagram</span>@piercing.beauty.lodz</a></li>
+              <li><a href="tel:+48739003788"><span class="mono">Szkolenia</span>739 003 788</a></li>
             </ul>
-
-            <div class="hours">
-              <h3>
-                Godziny otwarcia
-                <span class="open-status" id="open-status" hidden></span>
-              </h3>
-              <table>
-                <tbody>
-                  <tr data-days="1"><th scope="row">Poniedziałek</th><td>10:30–19:00</td></tr>
-                  <tr data-days="2"><th scope="row">Wtorek</th><td>10:30–19:00</td></tr>
-                  <tr data-days="3"><th scope="row">Środa</th><td>10:30–19:00</td></tr>
-                  <tr data-days="4"><th scope="row">Czwartek</th><td>10:30–19:00</td></tr>
-                  <tr data-days="5"><th scope="row">Piątek</th><td>10:30–19:00</td></tr>
-                  <tr data-days="6"><th scope="row">Sobota</th><td>9:00–15:00</td></tr>
-                  <tr data-days="0"><th scope="row">Niedziela</th><td>9:00–14:00</td></tr>
-                </tbody>
-              </table>
-            </div>
-
             <div class="contact-actions">
-              <a class="btn btn--dark" href="https://booksy.com/pl-pl/6400_piercing-beauty-maria-twarowska_tatuaz-i-piercing_23280_lodz" target="_blank" rel="noopener">Umów wizytę</a>
-              <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Kopernika%2062%2F3%2C%2090-553%20%C5%81%C3%B3d%C5%BA" target="_blank" rel="noopener">Wyznacz trasę</a>
+              <a class="btn" href="https://booksy.com/pl-pl/6400_piercing-beauty-maria-twarowska_tatuaz-i-piercing_23280_lodz" target="_blank" rel="noopener">Umów wizytę <span aria-hidden="true">↗</span></a>
+              <a class="btn btn--line" href="https://www.google.com/maps/dir/?api=1&amp;destination=51.7582383,19.4382652" target="_blank" rel="noopener">Wyznacz trasę <span aria-hidden="true">↗</span></a>
             </div>
           </div>
 
-          <!-- Mapa ładuje się dopiero po kliknięciu (bez ciasteczek Google przy wejściu na stronę) -->
           <div class="map" id="map">
-            <div class="map-placeholder">
-              <svg class="icon icon--lg" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
-              <p><strong>Tobaco Park</strong><br>ul. Kopernika 62 lok. 3, Łódź</p>
-              <button class="btn btn--dark" type="button" id="map-load">Pokaż mapę</button>
-              <p class="small">Po kliknięciu załadujemy mapę Google.</p>
-            </div>
+            <button type="button" class="map-btn" id="map-load">
+              <span class="mono">Mapa Google</span>
+              <span>Pokaż na mapie</span>
+            </button>
           </div>
         </div>
       </div>
     </section>
-
   </main>
 
-  <!-- ============ STOPKA ============ -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <svg class="footer-logo" aria-hidden="true"><use href="#logo"/></svg>
-      <p class="footer-claim"><em>Tylko piercing. Od ponad 10 lat.</em></p>
-      <nav class="footer-links" aria-label="Linki w stopce">
-        <a href="https://booksy.com/pl-pl/6400_piercing-beauty-maria-twarowska_tatuaz-i-piercing_23280_lodz" target="_blank" rel="noopener">Booksy</a>
-        <a href="https://www.instagram.com/piercing.beauty.lodz/" target="_blank" rel="noopener">Instagram</a>
-        <a href="tel:+48796396300">796 396 300</a>
-      </nav>
-      <p class="footer-copy">© <span id="year">2026</span> Piercing &amp; Beauty – Maria Twarowska · ul. Kopernika 62/3, Łódź</p>
+  <!-- ===================== STOPKA ===================== -->
+  <footer class="ftr">
+    <div class="wrap">
+      <p class="ftr-mark" aria-hidden="true">Piercing <em>&amp;</em> Beauty</p>
+      <div class="ftr-row mono">
+        <span>© <span id="year">2026</span> Maria Twarowska Piercing &amp; Beauty</span>
+        <nav aria-label="Linki w stopce">
+          <a href="https://booksy.com/pl-pl/6400_piercing-beauty-maria-twarowska_tatuaz-i-piercing_23280_lodz" target="_blank" rel="noopener">Booksy</a>
+          <a href="https://www.instagram.com/piercing.beauty.lodz/" target="_blank" rel="noopener">Instagram</a>
+          <a href="#top">Do góry ↑</a>
+        </nav>
+      </div>
     </div>
   </footer>
 
   <!-- Pasek na telefonie -->
-  <div class="mobile-bar" aria-label="Szybki kontakt">
-    <a class="mobile-bar-call" href="tel:+48796396300" aria-label="Zadzwoń: 796 396 300">
-      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
-      Zadzwoń
-    </a>
-    <a class="mobile-bar-book" href="https://booksy.com/pl-pl/6400_piercing-beauty-maria-twarowska_tatuaz-i-piercing_23280_lodz" target="_blank" rel="noopener">Umów wizytę</a>
+  <div class="dock" aria-label="Szybki kontakt">
+    <a href="tel:+48796396300" class="dock-call">Zadzwoń</a>
+    <a href="https://booksy.com/pl-pl/6400_piercing-beauty-maria-twarowska_tatuaz-i-piercing_23280_lodz" target="_blank" rel="noopener" class="dock-book">Umów wizytę ↗</a>
   </div>
 
   <script src="js/main.js" defer></script>

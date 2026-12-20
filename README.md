@@ -17,13 +17,15 @@ Potem otwórz http://localhost:8000.
 - `index.html` — cała strona
 - `css/style.css` — wygląd
 - `js/main.js` — menu, zakładki cennika, godziny „otwarte teraz”, mapa po kliknięciu
-- `assets/fonts/` — czcionki trzymane lokalnie (Cormorant Garamond, Manrope; licencja SIL OFL)
+- `assets/fonts/` — czcionki trzymane lokalnie (Bodoni Moda, Inter Tight, JetBrains Mono; licencja SIL OFL)
+- `assets/img/` — zdjęcia (z profilu studia na Booksy), przycięte i w formacie WebP
 - `INFO.md` — wszystkie dane studia i lista brakujących materiałów
 
 ## Jak podmienić zdjęcia
 
-Każde miejsce na zdjęcie to element `<div class="ph ...">`. Zamień go na `<img>`, np.:
+Podmień plik w `assets/img/` na nowy o tej samej nazwie i proporcjach:
 
-```html
-<img src="assets/img/galeria/01.jpg" alt="Przekłucie helix" loading="lazy">
-```
+- `hero.webp` — 4:5, czarno-białe
+- `team/*.webp` — 4:5 (na stronie wyświetlane w czerni i bieli, kolor po najechaniu)
+- `lookbook/*.webp` — 4:5
+- `uslugi/*.webp` — 4:5, podgląd w cenniku (atrybut `data-img` przy pozycji)
