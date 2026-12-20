@@ -17,7 +17,7 @@ Potem otwórz http://localhost:8000.
 - `index.html` — cała strona
 - `css/style.css` — wygląd
 - `js/main.js` — menu, zakładki cennika, godziny „otwarte teraz”, mapa po kliknięciu
-- `assets/fonts/` — czcionki trzymane lokalnie (Bodoni Moda, Inter Tight, JetBrains Mono; licencja SIL OFL)
+- `assets/fonts/` — czcionki trzymane lokalnie (Bodoni Moda, Inter Tight; licencja SIL OFL)
 - `assets/img/` — zdjęcia (z profilu studia na Booksy), przycięte i w formacie WebP
 - `INFO.md` — wszystkie dane studia i lista brakujących materiałów
 

@@ -107,17 +107,6 @@
     pre.observe(pricesSection);
   }
 
-  /* ---------- Lookbook: strzałki ---------- */
-  var track = $("#lookbook-track");
-  $$(".ctrl").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var dir = parseInt(btn.getAttribute("data-scroll"), 10);
-      var item = $("li", track);
-      var step = item ? item.getBoundingClientRect().width + 16 : 300;
-      track.scrollBy({ left: dir * step * 2, behavior: reduce ? "auto" : "smooth" });
-    });
-  });
-
   /* ---------- Godziny otwarcia (czas w Polsce) ---------- */
   var HOURS = [ // [otwarcie, zamknięcie] w minutach; 0 = niedziela
     [540, 840], [630, 1140], [630, 1140], [630, 1140], [630, 1140], [630, 1140], [540, 900]
@@ -137,9 +126,9 @@
   var today = HOURS[now.day];
   var open = now.min >= today[0] && now.min < today[1];
   var label;
-  if (open) label = "Otwarte do " + hm(today[1]);
-  else if (now.min < today[0]) label = "Otwieramy o " + hm(today[0]);
-  else label = "Jutro od " + hm(HOURS[(now.day + 1) % 7][0]);
+  if (open) label = "teraz otwarte, do " + hm(today[1]);
+  else if (now.min < today[0]) label = "dziś od " + hm(today[0]);
+  else label = "jutro od " + hm(HOURS[(now.day + 1) % 7][0]);
 
   $$("[data-open-status]").forEach(function (el) {
     el.textContent = label;
@@ -166,14 +155,4 @@
   var y = $("#year");
   if (y) y.textContent = new Date().getFullYear();
 
-  /* ---------- Pojawianie się przy przewijaniu ---------- */
-  if (!reduce && "IntersectionObserver" in window) {
-    var els = $$(".label, .manifesto, .figures, .pillars li, .lookbook-head h2, .prices-head h2, .founder-copy, .founder-photo, .crew li, .care-head, .steps li, .heal, .faq-list, .academy-grid > *, .address, .contact-grid > *, .ftr-mark");
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
-      });
-    }, { rootMargin: "0px 0px -10% 0px" });
-    els.forEach(function (el) { el.classList.add("rv"); io.observe(el); });
-  }
 })();

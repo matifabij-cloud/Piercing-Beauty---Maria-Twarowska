@@ -65,8 +65,8 @@ Na Booksy jest też Anna Cielecka (Senior Piercer z Berlina, gość ŁWP 2026) �
 ## Wygląd
 
 - Logo: czarno-białe, okrąg z napisami „MARIA TWAROWSKA” / „PIERCING & BEAUTY”, w środku kółko (podkowa) przebite igłą.
-- Kierunek: redakcyjny lookbook — czerń, biel (jak logo i baner FB), duże zdjęcia makro prac, precyzyjne „techniczne” detale.
-- Czcionki: Bodoni Moda (nagłówki), Inter Tight (tekst), JetBrains Mono (etykiety, ceny, wiek). Lokalnie w `assets/fonts/` (bez Google Fonts — RODO).
+- Kierunek: czarno-biały, oparty na zdjęciach studia. Bez ozdobników: bez obracającej się pieczątki, numerków sekcji, etykiet WIELKIMI LITERAMI, strzałek przy linkach i animacji przy przewijaniu. Godziny podane zwykłym zdaniem.
+- Czcionki: Bodoni Moda (nagłówki), Inter Tight (tekst). Lokalnie w `assets/fonts/` (bez Google Fonts, RODO).
 - Zdjęcia: z profilu studia na Booksy (zespół, prace, studio, logo).
 
 ## Cennik
