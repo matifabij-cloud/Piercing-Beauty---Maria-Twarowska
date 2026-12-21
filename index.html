@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pl">
+<html lang="pl" data-theme="jasna">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -18,6 +18,10 @@
   <link rel="preload" href="assets/fonts/inter-tight-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/img/foto/maria-bw.webp" as="image" type="image/webp">
   <link rel="stylesheet" href="css/style.css">
+  <script>
+    /* Podgląd kolorów: ?motyw=jasna | czarna | bordo (do usunięcia po wyborze) */
+    (function () { var m = location.search.match(/motyw=(jasna|czarna|bordo)/); if (m) document.documentElement.setAttribute("data-theme", m[1]); })();
+  </script>
 
   <script type="application/ld+json">
   {
@@ -91,7 +95,7 @@
     </section>
 
     <!-- STUDIO -->
-    <section class="studio" id="studio" aria-labelledby="studio-title">
+    <section class="studio s-base" id="studio" aria-labelledby="studio-title">
       <div class="wrap">
         <div class="studio-intro">
           <h2 id="studio-title" class="h2">Tylko piercing</h2>
@@ -124,7 +128,7 @@
     </section>
 
     <!-- PRACE -->
-    <section class="works" id="prace" aria-labelledby="prace-title">
+    <section class="works s-strong" id="prace" aria-labelledby="prace-title">
       <div class="wrap">
         <div class="works-head">
           <h2 id="prace-title" class="h2">Nasze prace</h2>
@@ -148,7 +152,7 @@
     </section>
 
     <!-- CENNIK -->
-    <section class="prices" id="cennik" aria-labelledby="cennik-title">
+    <section class="prices s-base" id="cennik" aria-labelledby="cennik-title">
       <div class="wrap">
         <div class="prices-head">
           <h2 id="cennik-title" class="h2">Cennik</h2>
@@ -267,7 +271,7 @@
     </section>
 
     <!-- ZESPÓŁ -->
-    <section class="team" id="zespol" aria-labelledby="zespol-title">
+    <section class="team s-soft" id="zespol" aria-labelledby="zespol-title">
       <div class="wrap">
         <article class="founder">
           <figure class="founder-photo">
@@ -332,7 +336,7 @@
     </section>
 
     <!-- PIELĘGNACJA -->
-    <section class="care" id="pielegnacja" aria-labelledby="care-title">
+    <section class="care s-strong" id="pielegnacja" aria-labelledby="care-title">
       <div class="wrap care-grid">
         <div class="care-head">
           <h2 id="care-title" class="h2">Po przekłuciu</h2>
@@ -366,7 +370,7 @@
     </section>
 
     <!-- FAQ -->
-    <section class="faq" id="faq" aria-labelledby="faq-title">
+    <section class="faq s-base" id="faq" aria-labelledby="faq-title">
       <div class="wrap faq-grid">
         <h2 id="faq-title" class="h2">Zanim przyjdziesz</h2>
         <div class="faq-list">
@@ -400,7 +404,7 @@
     </section>
 
     <!-- SZKOLENIA -->
-    <section class="academy" id="szkolenia" aria-labelledby="academy-title">
+    <section class="academy s-soft" id="szkolenia" aria-labelledby="academy-title">
       <div class="wrap academy-grid">
         <h2 id="academy-title" class="h2">Uczymy piercerów</h2>
         <div class="academy-copy">
@@ -412,54 +416,36 @@
     </section>
 
     <!-- KONTAKT -->
-    <section class="contact" id="kontakt" aria-labelledby="kontakt-title">
+    <section class="contact s-strong" id="kontakt" aria-labelledby="kontakt-title">
       <div class="wrap">
-        <h2 id="kontakt-title" class="h2">Kontakt i&nbsp;dojazd</h2>
-
+        <h2 id="kontakt-title" class="h2">Kontakt</h2>
         <div class="contact-grid">
-          <div class="contact-info">
-            <address>
-              Piercing &amp; Beauty – Maria Twarowska<br>
-              ul. Mikołaja Kopernika 62 lok. 3<br>
-              90-553 Łódź, Tobaco Park
-            </address>
-            <p>
-              <a href="tel:+48796396300">796 396 300</a><br>
-              <a href="mailto:twarowska.beauty@gmail.com">twarowska.beauty@gmail.com</a><br>
-              <a href="https://www.instagram.com/piercing.beauty.lodz/" target="_blank" rel="noopener">Instagram: @piercing.beauty.lodz</a>
-            </p>
-            <p class="contact-small">Pytania o&nbsp;szkolenia: <a href="tel:+48739003788">739 003 788</a></p>
-            <div class="contact-actions">
-              <a class="btn" href="https://booksy.com/pl-pl/6400_piercing-beauty-maria-twarowska_tatuaz-i-piercing_23280_lodz" target="_blank" rel="noopener">Umów wizytę na Booksy</a>
-              <a class="text-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=51.7582383,19.4382652" target="_blank" rel="noopener">Wyznacz trasę w&nbsp;Mapach Google</a>
-            </div>
+          <div class="contact-col">
+            <p class="contact-big">ul. Kopernika 62/3<br>90-553 Łódź, Tobaco Park</p>
+            <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=51.7582383,19.4382652" target="_blank" rel="noopener">Wyznacz trasę</a></p>
+            <ul class="contact-links">
+              <li><a href="tel:+48796396300">796 396 300</a></li>
+              <li><a href="https://www.instagram.com/piercing.beauty.lodz/" target="_blank" rel="noopener">@piercing.beauty.lodz</a></li>
+              <li><a href="mailto:twarowska.beauty@gmail.com">twarowska.beauty@gmail.com</a></li>
+            </ul>
           </div>
-
-          <div class="contact-hours">
-            <h3>Godziny otwarcia</h3>
+          <div class="contact-col">
             <table class="hours">
+              <caption>Godziny otwarcia</caption>
               <tbody>
-                <tr data-day="1"><th scope="row">Poniedziałek</th><td>10:30–19:00</td></tr>
-                <tr data-day="2"><th scope="row">Wtorek</th><td>10:30–19:00</td></tr>
-                <tr data-day="3"><th scope="row">Środa</th><td>10:30–19:00</td></tr>
-                <tr data-day="4"><th scope="row">Czwartek</th><td>10:30–19:00</td></tr>
-                <tr data-day="5"><th scope="row">Piątek</th><td>10:30–19:00</td></tr>
-                <tr data-day="6"><th scope="row">Sobota</th><td>9:00–15:00</td></tr>
-                <tr data-day="0"><th scope="row">Niedziela</th><td>9:00–14:00</td></tr>
+                <tr data-days="1 2 3 4 5"><th scope="row">Poniedziałek – piątek</th><td>10:30–19:00</td></tr>
+                <tr data-days="6"><th scope="row">Sobota</th><td>9:00–15:00</td></tr>
+                <tr data-days="0"><th scope="row">Niedziela</th><td>9:00–14:00</td></tr>
               </tbody>
             </table>
-            <p class="contact-small" data-open-status></p>
+            <a class="btn" href="https://booksy.com/pl-pl/6400_piercing-beauty-maria-twarowska_tatuaz-i-piercing_23280_lodz" target="_blank" rel="noopener">Umów wizytę na Booksy</a>
           </div>
-
-          <figure class="contact-photo">
-            <img src="assets/img/foto/studio.webp" alt="Piercerki przy pracy w studiu" width="1000" height="667" loading="lazy">
-          </figure>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="ftr">
+  <footer class="ftr s-strong">
     <div class="wrap ftr-row">
       <p class="ftr-brand"><img src="assets/img/logo.png" alt="" width="32" height="32">Piercing &amp; Beauty – Maria Twarowska</p>
       <nav aria-label="Linki w stopce">

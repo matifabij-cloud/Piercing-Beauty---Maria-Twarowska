@@ -130,13 +130,10 @@
   else if (now.min < today[0]) label = "Dziś otwieramy o " + hm(today[0]) + ".";
   else label = "Dziś już zamknięte, jutro od " + hm(HOURS[(now.day + 1) % 7][0]) + ".";
 
-  $$("[data-open-status]").forEach(function (el) {
-    el.textContent = label;
-    el.classList.toggle("is-open", open);
-    el.classList.toggle("is-closed", !open);
+  $$("[data-open-status]").forEach(function (el) { el.textContent = label; });
+  $$(".hours tr[data-days]").forEach(function (tr) {
+    if (tr.getAttribute("data-days").split(" ").indexOf(String(now.day)) > -1) tr.classList.add("is-today");
   });
-  var todayRow = $('.hours tr[data-day="' + now.day + '"]');
-  if (todayRow) todayRow.classList.add("is-today");
 
   /* ---------- Rok w stopce ---------- */
   var y = $("#year");
