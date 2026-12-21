@@ -12,6 +12,9 @@ python3 -m http.server 8000
 
 Potem otwórz http://localhost:8000.
 
+Po każdej zmianie w `css/style.css` albo `js/main.js` podbij numer `?v=` przy linkach w `index.html`.
+Inaczej przeglądarki odwiedzających mogą dalej używać starego pliku z pamięci podręcznej.
+
 ## Struktura
 
 - `index.html` — cała strona
