@@ -66,7 +66,7 @@ Na Booksy jest też Anna Cielecka (Senior Piercer z Berlina, gość ŁWP 2026) �
 
 - Logo: czarno-białe, okrąg z napisami „MARIA TWAROWSKA” / „PIERCING & BEAUTY”, w środku kółko (podkowa) przebite igłą.
 - Kierunek: czarno-biały „magazyn” (wariant A wybrany przez klienta): zdjęcie Marii na cały ekran startowy, tytuł i jedno zdanie, bez godzin, przycisku i telefonu na starcie. Wszystko ma być czytelne: Bodoni z grubszymi kreskami (opsz 24, grubość 500), tekst 18 px, ciemniejszy szary. Bez ozdobników: bez obracającej się pieczątki, kafelków, etykiet WIELKIMI LITERAMI, strzałek i animacji przy przewijaniu.
-- Układ (v5): jedna siatka 12 kolumn, w każdej sekcji tytuł po lewej (4 kolumny), treść po prawej (8). Sekcje na zmianę jasne i czarne. Tylko najważniejsze: studio, 8 prac, cennik najczęstszych przekłuć (pełny na Booksy), Maria i zespół, „Zanim przyjdziesz / Po przekłuciu”, kontakt. Kolory w jednym miejscu (`data-theme`: jasna, czarna, bordo; podgląd `?motyw=`).
+- Układ (v5): jedna siatka 12 kolumn, w każdej sekcji tytuł po lewej (4 kolumny), treść po prawej (8). Sekcje na zmianę jasne i czarne. Tylko najważniejsze: studio, 8 prac, cennik najczęstszych przekłuć (pełny na Booksy), Maria i zespół, „Zanim przyjdziesz / Po przekłuciu”, kontakt. Kolory: jasny papier, czerń i jaśniejszy szary, ustawione w jednym miejscu na górze `css/style.css`.
 - Czcionki: Bodoni Moda (nagłówki), Inter Tight (tekst). Lokalnie w `assets/fonts/` (bez Google Fonts, RODO).
 - Zdjęcia: z profilu studia na Booksy (zespół, prace, studio, logo).
 

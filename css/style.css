@@ -26,29 +26,16 @@
 @font-face { font-family: "Inter Tight"; font-weight: 600; font-display: swap; src: url("../assets/fonts/inter-tight-latin-600-normal.woff2") format("woff2");
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 
-/* ---------- Kolory: trzy motywy, każdy ma trzy powierzchnie ----------
+/* ---------- Kolory: trzy powierzchnie ----------
    base   – główne tło
    soft   – lekko przyciemnione, dla sekcji naprzemiennych
    strong – mocny kontrast (pasy przerywające stronę)                     */
-:root, [data-theme="jasna"] {
+:root {
   --base: #efeeeb;   --base-fg: #000;   --base-mute: #48473f;
   --soft: #e1dfda;   --soft-fg: #000;   --soft-mute: #45443d;
   --strong: #000;    --strong-fg: #f3f2ef; --strong-mute: rgba(243, 242, 239, .8);
   --logo-base: none; --logo-strong: invert(1);
 }
-[data-theme="czarna"] {
-  --base: #0b0b0b;   --base-fg: #f1efea;   --base-mute: rgba(241, 239, 234, .76);
-  --soft: #1c1b19;   --soft-fg: #f1efea;   --soft-mute: rgba(241, 239, 234, .76);
-  --strong: #e9e7e1; --strong-fg: #0b0b0b; --strong-mute: #45443d;
-  --logo-base: invert(1); --logo-strong: none;
-}
-[data-theme="bordo"] {
-  --base: #f2e5e1;   --base-fg: #2a0b13;   --base-mute: #5e3d44;
-  --soft: #e6d0cb;   --soft-fg: #2a0b13;   --soft-mute: #573840;
-  --strong: #3f111d; --strong-fg: #f7e9e5; --strong-mute: rgba(247, 233, 229, .8);
-  --logo-base: none; --logo-strong: invert(1);
-}
-
 :root {
   --serif: "Bodoni", "Didot", "Bodoni 72", "Times New Roman", serif;
   --sans: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
