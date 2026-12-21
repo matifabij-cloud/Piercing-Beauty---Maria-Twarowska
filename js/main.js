@@ -126,9 +126,9 @@
   var today = HOURS[now.day];
   var open = now.min >= today[0] && now.min < today[1];
   var label;
-  if (open) label = "teraz otwarte, do " + hm(today[1]);
-  else if (now.min < today[0]) label = "dziś od " + hm(today[0]);
-  else label = "jutro od " + hm(HOURS[(now.day + 1) % 7][0]);
+  if (open) label = "Teraz otwarte, do " + hm(today[1]) + ".";
+  else if (now.min < today[0]) label = "Dziś otwieramy o " + hm(today[0]) + ".";
+  else label = "Dziś już zamknięte, jutro od " + hm(HOURS[(now.day + 1) % 7][0]) + ".";
 
   $$("[data-open-status]").forEach(function (el) {
     el.textContent = label;
@@ -137,19 +137,6 @@
   });
   var todayRow = $('.hours tr[data-day="' + now.day + '"]');
   if (todayRow) todayRow.classList.add("is-today");
-
-  /* ---------- Mapa po kliknięciu ---------- */
-  var mapBtn = $("#map-load");
-  if (mapBtn) {
-    mapBtn.addEventListener("click", function () {
-      var f = document.createElement("iframe");
-      f.src = "https://www.google.com/maps?q=51.7582383,19.4382652&z=16&output=embed";
-      f.title = "Mapa: Piercing & Beauty – Maria Twarowska, ul. Kopernika 62/3, Łódź";
-      f.loading = "lazy";
-      f.referrerPolicy = "no-referrer-when-downgrade";
-      $("#map").replaceChildren(f);
-    });
-  }
 
   /* ---------- Rok w stopce ---------- */
   var y = $("#year");
