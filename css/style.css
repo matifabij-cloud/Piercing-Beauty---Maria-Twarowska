@@ -183,25 +183,33 @@ button { font: inherit; color: inherit; }
    START: zdjęcie na cały ekran, tytuł i jedno zdanie
    ===================================================================== */
 .hero {
-  position: relative; isolation: isolate; overflow: hidden;
+  position: relative;
+  display: grid;
   min-height: 100svh;
-  display: flex; flex-direction: column; justify-content: flex-end;
   background: #000; color: #fff;
 }
-.hero-bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; }
-.hero::after {
-  content: ""; position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 42%, rgba(0,0,0,.85) 84%);
+.hero-photo { position: relative; overflow: hidden; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+/* przyciemnienie tylko u góry zdjęcia, żeby menu było czytelne */
+.hero-photo::after {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 160px;
+  background: linear-gradient(180deg, rgba(0,0,0,.55), rgba(0,0,0,0));
 }
-.hero-copy { padding-top: calc(var(--hdr) + 40px); padding-bottom: clamp(40px, 8vh, 80px); }
-.hero-title { font-size: clamp(3.4rem, 10vw, 10.5rem); line-height: 0.92; letter-spacing: -0.025em; margin: 0 0 28px -0.04em; }
-.hero-title span { white-space: nowrap; }
-.hero-lead { max-width: 32em; font-size: clamp(1.12rem, 1.4vw, 1.3rem); line-height: 1.5; }
-@media (max-width: 860px) {
-  .hero { min-height: 88svh; }
-  .hero-bg { object-position: 42% 30%; }
-  .hero-title { font-size: clamp(3.2rem, 17vw, 7rem); margin-bottom: 20px; }
-  .hero-title span { display: block; }
+.hero-copy { display: flex; flex-direction: column; justify-content: flex-end; padding: 40px var(--pad) clamp(40px, 7vh, 72px); }
+.hero-title { font-size: clamp(3.4rem, 15vw, 6rem); line-height: 0.95; letter-spacing: -0.025em; margin: 0 0 24px -0.04em; }
+.hero-title span { display: block; white-space: nowrap; }
+.hero-lead { max-width: 28em; font-size: clamp(1.06rem, 1.3vw, 1.25rem); line-height: 1.5; color: rgba(255,255,255,.86); }
+
+/* telefon: zdjęcie na górze, napis pod nim na czerni */
+@media (max-width: 899px) {
+  .hero { grid-template-rows: 58svh auto; min-height: 0; }
+}
+/* komputer: okładka na dwie kolumny, napis po lewej, zdjęcie po prawej */
+@media (min-width: 900px) {
+  .hero { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .hero-photo { grid-column: 2; grid-row: 1; }
+  .hero-copy { grid-column: 1; grid-row: 1; padding-top: calc(var(--hdr) + 40px); }
+  .hero-title { font-size: clamp(3.6rem, 7.4vw, 9rem); margin-bottom: 32px; }
 }
 
 /* =====================================================================
