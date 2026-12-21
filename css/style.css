@@ -97,7 +97,7 @@ button { font: inherit; color: inherit; }
 
 /* Bodoni: niższa wartość opsz daje grubsze kreski, więc nic nie znika na ekranie */
 .h2, .hero-title, .manifesto, .facts dt, .menu-group h3, .crew h3, .visit-title,
-.hdr-brand span, .hdr-nav ul a, .contact-big, .ftr-brand {
+.hdr-brand span, .hdr-nav ul a, .ftr-brand {
   font-family: var(--serif); font-weight: 500;
   font-variation-settings: "opsz" 24;
 }
@@ -263,7 +263,6 @@ button { font: inherit; color: inherit; }
 .prices-side { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
 .prices-side p { color: var(--mute); max-width: 24em; }
 .prices-side .h2 { margin-bottom: 8px; }
-.prices-side .btn { margin-top: 16px; }
 @media (min-width: 900px) { .prices-side { position: sticky; top: calc(var(--hdr) + 32px); align-self: start; } }
 
 .menu { display: grid; gap: 48px var(--gut); align-items: start; }
@@ -302,18 +301,20 @@ button { font: inherit; color: inherit; }
 .visit-list strong { display: block; color: var(--fg); font-weight: 500; margin-bottom: 2px; }
 @media (min-width: 700px) { .visit { grid-template-columns: 1fr 1fr; column-gap: clamp(32px, 6vw, 96px); } }
 
-/* ---------- Kontakt ---------- */
-.contact { display: grid; gap: 48px var(--gut); }
-.contact > div { border-top: 1px solid var(--fg); padding-top: 24px; }
-.contact-big { font-size: var(--t-xl); line-height: 1.2; letter-spacing: -0.01em; text-align: left; }
-.contact-links { margin-top: 24px; display: grid; gap: 6px; }
-.contact-links a { overflow-wrap: anywhere; }
-.hours { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; margin-bottom: 28px; }
-.hours caption { margin-bottom: 16px; }
-.hours th, .hours td { padding: 10px 0; border-bottom: 1px solid var(--line); font-weight: 400; text-align: left; }
-.hours td { text-align: right; white-space: nowrap; }
-.hours tr.is-today th, .hours tr.is-today td { font-weight: 600; }
-@media (min-width: 700px) { .contact { grid-template-columns: 1fr 1fr; } }
+/* ---------- Kontakt: jak Wizyta, dwie równe kolumny po 3 wiersze ---------- */
+.contact { display: grid; gap: 48px var(--gut); margin-top: clamp(32px, 4vw, 56px); }
+.kv { width: 100%; border-collapse: collapse; border-top: 1px solid var(--fg); font-variant-numeric: tabular-nums; }
+.kv caption {
+  caption-side: top; text-align: left; padding: 24px 0 8px;
+  font-family: var(--serif); font-weight: 500; font-variation-settings: "opsz" 24;
+  font-size: var(--t-xl); line-height: 1.2; letter-spacing: -0.01em;
+}
+.kv th, .kv td { padding: 14px 0; border-bottom: 1px solid var(--line); font-weight: 400; text-align: left; }
+.kv th { color: var(--mute); padding-right: 16px; }
+.kv td { text-align: right; }
+.kv a { color: var(--fg); overflow-wrap: anywhere; }
+.hours tr.is-today th, .hours tr.is-today td { color: var(--fg); font-weight: 600; }
+@media (min-width: 700px) { .contact { grid-template-columns: 1fr 1fr; column-gap: clamp(32px, 6vw, 96px); } }
 
 /* =====================================================================
    STOPKA
