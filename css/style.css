@@ -237,8 +237,6 @@ button { font: inherit; color: inherit; }
   .col-side { grid-column: 1 / span 4; }
   .col-main { grid-column: 5 / -1; }
 }
-.sec-note { color: var(--mute); align-self: end; }
-.sec-note a { color: var(--fg); }
 .small { font-size: var(--t-s); color: var(--mute); }
 
 /* ---------- Studio: rozkładówka, zdjęcie po lewej, tekst po prawej ---------- */
