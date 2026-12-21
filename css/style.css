@@ -243,7 +243,6 @@ button { font: inherit; color: inherit; }
 
 /* ---------- Studio ---------- */
 .manifesto { font-size: var(--t-xl); line-height: 1.25; letter-spacing: -0.01em; max-width: 24em; }
-.proof { margin-top: 24px; color: var(--mute); max-width: 36em; }
 .facts { display: grid; gap: 28px var(--gut); margin-top: 56px; }
 .facts > div { border-top: 1px solid var(--fg); padding-top: 16px; }
 .facts dt { font-size: var(--t-l); line-height: 1.2; margin-bottom: 8px; }
