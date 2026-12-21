@@ -66,6 +66,7 @@ Na Booksy jest też Anna Cielecka (Senior Piercer z Berlina, gość ŁWP 2026) �
 
 - Logo: czarno-białe, okrąg z napisami „MARIA TWAROWSKA” / „PIERCING & BEAUTY”, w środku kółko (podkowa) przebite igłą.
 - Kierunek: czarno-biały „magazyn” (wariant A wybrany przez klienta): zdjęcie Marii na cały ekran startowy, tytuł i jedno zdanie, bez godzin, przycisku i telefonu na starcie. Wszystko ma być czytelne: Bodoni z grubszymi kreskami (opsz 24, grubość 500), tekst 18 px, ciemniejszy szary. Bez ozdobników: bez obracającej się pieczątki, kafelków, etykiet WIELKIMI LITERAMI, strzałek i animacji przy przewijaniu.
+- Układ (v5): jedna siatka 12 kolumn, w każdej sekcji tytuł po lewej (4 kolumny), treść po prawej (8). Sekcje na zmianę jasne i czarne. Tylko najważniejsze: studio, 8 prac, cennik najczęstszych przekłuć (pełny na Booksy), Maria i zespół, „Zanim przyjdziesz / Po przekłuciu”, kontakt. Kolory w jednym miejscu (`data-theme`: jasna, czarna, bordo; podgląd `?motyw=`).
 - Czcionki: Bodoni Moda (nagłówki), Inter Tight (tekst). Lokalnie w `assets/fonts/` (bez Google Fonts, RODO).
 - Zdjęcia: z profilu studia na Booksy (zespół, prace, studio, logo).
 
@@ -78,7 +79,7 @@ Przepisany z Booksy (grudzień 2026) — 61 pozycji, z wiekiem minimalnym. Przy 
 - [x] Logo — wzięte z Booksy (jest OK, ale wektor SVG byłby ostrzejszy)
 - [ ] Zdjęcie główne w lepszej rozdzielczości (teraz z Booksy, ~800 px szer.)
 - [x] Zdjęcia zespołu — z Booksy
-- [x] Zdjęcia prac — z Booksy (lookbook + podgląd w cenniku)
+- [x] Zdjęcia prac — z Booksy (lookbook)
 - [ ] Zdjęcia studia (wnętrze)
 - [ ] Treść „Jak się dostać?” (wyróżniona relacja na IG)
 - [ ] Treść „Zaleceń po Body Piercingu” — teraz na stronie są ogólne zalecenia
@@ -89,5 +90,5 @@ Przepisany z Booksy (grudzień 2026) — 61 pozycji, z wiekiem minimalnym. Przy 
 
 - [ ] Zasady dla osób niepełnoletnich (od ilu lat, czy z rodzicem/opiekunem, czy z dowodem)
 - [ ] Czy Justyna ma być na stronie (jest na Booksy, ale nie w opisie zespołu)
-- [ ] Czasy gojenia w sekcji „Pielęgnacja” (wpisane orientacyjne, ogólnie przyjęte)
+- [ ] Czasy gojenia (na razie usunięte ze strony, dopisać po potwierdzeniu)
 - [ ] Ucięte zdanie z grafiku: „Godziny poza grafikiem? Pracujesz w tygodniu a niedziela…”

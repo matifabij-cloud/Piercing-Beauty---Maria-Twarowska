@@ -3,7 +3,6 @@
 
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
-  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* ---------- Nagłówek: przezroczysty na hero, pełny niżej ---------- */
   var hdr = $("#hdr");
@@ -37,80 +36,7 @@
     });
   }
 
-  /* ---------- Cennik: zakładki ---------- */
-  var tabs = $$('.cat[role="tab"]');
-
-  function selectTab(tab, focus) {
-    tabs.forEach(function (t) {
-      var on = t === tab;
-      t.setAttribute("aria-selected", String(on));
-      t.tabIndex = on ? 0 : -1;
-      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
-    });
-    if (focus) tab.focus();
-    var first = $("#" + tab.getAttribute("aria-controls") + " li[data-img]");
-    if (first) showPreview(first);
-  }
-
-  tabs.forEach(function (tab, i) {
-    tab.addEventListener("click", function () { selectTab(tab); });
-    tab.addEventListener("keydown", function (e) {
-      var n = null;
-      if (e.key === "ArrowRight") n = tabs[(i + 1) % tabs.length];
-      if (e.key === "ArrowLeft") n = tabs[(i - 1 + tabs.length) % tabs.length];
-      if (e.key === "Home") n = tabs[0];
-      if (e.key === "End") n = tabs[tabs.length - 1];
-      if (n) { e.preventDefault(); selectTab(n, true); }
-    });
-  });
-
-  /* ---------- Cennik: podgląd zdjęcia przy najechaniu ---------- */
-  var pImg = $("#preview-img");
-  var pName = $("#preview-name");
-  var pPrice = $("#preview-price");
-  var activeRow = null;
-  var swapTimer = null;
-
-  function showPreview(row) {
-    if (!pImg || row === activeRow) return;
-    if (activeRow) activeRow.classList.remove("is-active");
-    activeRow = row;
-    row.classList.add("is-active");
-    pName.textContent = $(".pl-name", row).textContent;
-    pPrice.textContent = $(".pl-price", row).textContent;
-    var src = row.getAttribute("data-img");
-    if (!src || pImg.getAttribute("src") === src) return;
-    clearTimeout(swapTimer);
-    pImg.classList.add("is-swapping");
-    swapTimer = setTimeout(function () {
-      var next = new Image();
-      next.onload = next.onerror = function () {
-        pImg.src = src;
-        requestAnimationFrame(function () { pImg.classList.remove("is-swapping"); });
-      };
-      next.src = src;
-    }, reduce ? 0 : 160);
-  }
-
-  $$(".pl li").forEach(function (row) {
-    row.addEventListener("mouseenter", function () { showPreview(row); });
-  });
-
-  // Wstępne ładowanie zdjęć usług, gdy cennik jest blisko
-  var pricesSection = $("#cennik");
-  if (pricesSection && "IntersectionObserver" in window && window.matchMedia("(min-width: 960px)").matches) {
-    var pre = new IntersectionObserver(function (entries) {
-      if (!entries[0].isIntersecting) return;
-      $$(".pl li[data-img]").forEach(function (r) { var i = new Image(); i.src = r.getAttribute("data-img"); });
-      pre.disconnect();
-    }, { rootMargin: "400px" });
-    pre.observe(pricesSection);
-  }
-
   /* ---------- Godziny otwarcia (czas w Polsce) ---------- */
-  var HOURS = [ // [otwarcie, zamknięcie] w minutach; 0 = niedziela
-    [540, 840], [630, 1140], [630, 1140], [630, 1140], [630, 1140], [630, 1140], [540, 900]
-  ];
   function nowPL() {
     try {
       var parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Warsaw", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date());
@@ -120,17 +46,7 @@
       var d = new Date(); return { day: d.getDay(), min: d.getHours() * 60 + d.getMinutes() };
     }
   }
-  function hm(min) { var h = Math.floor(min / 60), m = min % 60; return h + ":" + (m < 10 ? "0" : "") + m; }
-
   var now = nowPL();
-  var today = HOURS[now.day];
-  var open = now.min >= today[0] && now.min < today[1];
-  var label;
-  if (open) label = "Teraz otwarte, do " + hm(today[1]) + ".";
-  else if (now.min < today[0]) label = "Dziś otwieramy o " + hm(today[0]) + ".";
-  else label = "Dziś już zamknięte, jutro od " + hm(HOURS[(now.day + 1) % 7][0]) + ".";
-
-  $$("[data-open-status]").forEach(function (el) { el.textContent = label; });
   $$(".hours tr[data-days]").forEach(function (tr) {
     if (tr.getAttribute("data-days").split(" ").indexOf(String(now.day)) > -1) tr.classList.add("is-today");
   });
