@@ -289,10 +289,10 @@ button { font: inherit; color: inherit; }
 @media (min-width: 700px) { .visit { grid-template-columns: 1fr 1fr; column-gap: clamp(32px, 6vw, 96px); } }
 
 /* ---------- Kontakt: jak Wizyta, dwie równe kolumny po 3 wiersze ---------- */
-.contact { display: grid; gap: 48px var(--gut); margin-top: clamp(32px, 4vw, 56px); }
+.contact { display: grid; gap: 48px var(--gut); }
 .kv { width: 100%; border-collapse: collapse; border-top: 1px solid var(--fg); font-variant-numeric: tabular-nums; }
 .kv caption {
-  caption-side: top; text-align: left; padding: 24px 0 8px;
+  caption-side: top; text-align: left; padding: 0 0 8px;
   font-family: var(--serif); font-weight: 500; font-variation-settings: "opsz" 24;
   font-size: var(--t-xl); line-height: 1.2; letter-spacing: -0.01em;
 }
