@@ -60,7 +60,7 @@ body, .s-base, .s-soft, .s-strong { --line: color-mix(in srgb, var(--fg) 18%, tr
 
 /* ---------- Podstawy ---------- */
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: var(--hdr); }
+html { background: #000; /* tło pod stroną: czarne jak okładka i stopka, bez jasnego paska */ -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: var(--hdr); }
 body {
   margin: 0;
   font: 400 18px/1.6 var(--sans);
